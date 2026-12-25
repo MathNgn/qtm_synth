@@ -1,0 +1,40 @@
+{
+  "intent": {
+    "kind": "grover",
+    "width": 3,
+    "marked": "101"
+  },
+  "target": "line",
+  "level": 3,
+  "logical": 3,
+  "physical": 4,
+  "mapping": [
+    1,
+    2,
+    0,
+    3
+  ],
+  "depth": 110,
+  "cx": 38,
+  "logical_t_or_tdg": 28,
+  "qcec": "equivalent_up_to_global_phase",
+  "counts": {
+    "110": 26,
+    "001": 31,
+    "000": 21,
+    "010": 45,
+    "111": 27,
+    "011": 28,
+    "100": 27,
+    "101": 3891
+  },
+  "ms": {
+    "parse_intent": 0.023,
+    "build": 0.17,
+    "t_count": 2.032,
+    "lower": 7.165,
+    "verify": 3.97,
+    "simulate": 4.921,
+    "emit": 1.958
+  }
+}

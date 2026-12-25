@@ -1,0 +1,132 @@
+{
+ "intent": {
+  "algorithm": "shor",
+  "N": 15,
+  "a": 8,
+  "level": "logical"
+ },
+ "stages": {
+  "build_s": 0.003276753000136523,
+  "tcount_s": 0.1628165499998886
+ },
+ "logical": {
+  "qubits": 12,
+  "active_qubits": 12,
+  "depth": 31,
+  "twoq": 32,
+  "ops": {
+   "cp": 28,
+   "h": 16,
+   "ccx": 15,
+   "swap": 4,
+   "x": 1
+  },
+  "backend": "explicit"
+ },
+ "tcount": {
+  "t_exact_toffoli_like": 105,
+  "ccx": 15,
+  "cswap": 0,
+  "t_full_approx": 8031
+ },
+ "lowered": [
+  {
+   "target": "line",
+   "opt": 1,
+   "lower_s": 0.00832049099994947,
+   "qubits": 12,
+   "active_qubits": 12,
+   "depth": 416,
+   "twoq": 344,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.097248219,
+    "wall_s": 0.10323797000000923,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  },
+  {
+   "target": "line",
+   "opt": 3,
+   "lower_s": 0.022318034000136322,
+   "qubits": 12,
+   "active_qubits": 12,
+   "depth": 376,
+   "twoq": 237,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 1.04557612,
+    "wall_s": 1.0522403820000363,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   },
+   "ideal": {
+    "r_true": 4,
+    "p_order": 0.48779296875,
+    "p_factor": 0.48779296875,
+    "factors": [
+     [
+      3,
+      5
+     ]
+    ],
+    "shots": 2048
+   },
+   "sim_ideal_s": 0.12530163699989316,
+   "noisy": {
+    "r_true": 4,
+    "p_order": 0.28369140625,
+    "p_factor": 0.2890625,
+    "factors": [
+     [
+      3,
+      5
+     ]
+    ],
+    "shots": 2048
+   },
+   "sim_noisy_s": 16.92290508300016
+  },
+  {
+   "target": "heavyhex",
+   "opt": 1,
+   "lower_s": 0.03132810900001459,
+   "qubits": 19,
+   "active_qubits": 14,
+   "depth": 423,
+   "twoq": 323,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.15974267,
+    "wall_s": 0.1729303570000411,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  },
+  {
+   "target": "heavyhex",
+   "opt": 3,
+   "lower_s": 0.026471035999975356,
+   "qubits": 19,
+   "active_qubits": 12,
+   "depth": 350,
+   "twoq": 238,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.319935005,
+    "wall_s": 0.3259017350001159,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "intent": {
+  "algorithm": "shor",
+  "N": 21,
+  "a": 2,
+  "backend": "permutation"
+ },
+ "stages": {
+  "build_s": 2.70673161600007,
+  "tcount_s": 149.28360711699997
+ },
+ "logical": {
+  "qubits": 15,
+  "active_qubits": 15,
+  "depth": 19799,
+  "twoq": 10090,
+  "ops": {
+   "u": 10240,
+   "cx": 10040,
+   "rz": 6959,
+   "h": 860,
+   "cp": 45,
+   "swap": 5,
+   "x": 1
+  },
+  "backend": "permutation"
+ },
+ "tcount": {
+  "t_exact_toffoli_like": 0,
+  "ccx": 0,
+  "cswap": 0,
+  "t_full_approx": 4077091
+ },
+ "lowered": [
+  {
+   "target": "line",
+   "opt": 1,
+   "lower_s": 0.35595846000001075,
+   "qubits": 15,
+   "active_qubits": 15,
+   "depth": 47909,
+   "twoq": 21785,
+   "qcec": {
+    "verdict": "no_information",
+    "check_time_s": 120.012847081,
+    "wall_s": 120.98268080999992,
+    "checkers": {
+     "decision_diagram_simulation": "no_information"
+    }
+   }
+  },
+  {
+   "target": "line",
+   "opt": 3,
+   "lower_s": 0.9295392770000035,
+   "qubits": 15,
+   "active_qubits": 15,
+   "depth": 45101,
+   "twoq": 16527,
+   "qcec": {
+    "verdict": "no_information",
+    "check_time_s": 120.010845328,
+    "wall_s": 120.51426520700011,
+    "checkers": {
+     "decision_diagram_simulation": "no_information"
+    }
+   },
+   "ideal": {
+    "r_true": 6,
+    "p_order": 0.328125,
+    "p_factor": 0.328125,
+    "factors": [
+     [
+      3,
+      7
+     ]
+    ],
+    "shots": 2048
+   },
+   "sim_ideal_s": 9.371871339000108
+  }
+ ]
+}

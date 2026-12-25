@@ -1,0 +1,37 @@
+qiskit status=0 ms=9432
+Name: qiskit
+Version: 2.6.3
+qiskit-aer status=0 ms=1211
+Name: qiskit-aer
+Version: 0.18.4
+mqt.qcec status=0 ms=627
+Name: mqt-qcec
+Version: 3.12.1
+pytest status=0 ms=2649
+Name: pytest
+Version: 9.2.0
+pytket status=0 ms=15395
+Name: pytket
+Version: 2.18.6
+bqskit status=0 ms=3962
+Name: bqskit
+Version: 1.2.1
+mqt.ddsim status=0 ms=2874
+Name: mqt-ddsim
+Version: 2.7.0
+pyzx status=0 ms=4968
+Name: pyzx
+Version: 0.10.9
+stim status=0 ms=907
+Name: stim
+Version: 1.16.0
+pymatching status=0 ms=9208
+Name: PyMatching
+Version: 2.4.0
+qualtran status=0 ms=53778
+Name: qualtran
+Version: 0.7.0
+qrisp status=0 ms=19807
+Name: qrisp
+Version: 0.8.2
+mqt-qcec 3.12.1 has requirement mqt-core~=3.12.0, but you have mqt-core 3.11.0.

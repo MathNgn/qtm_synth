@@ -1,0 +1,70 @@
+{
+ "fem_convergence": [
+  {
+   "lc_fine": 0.25,
+   "nodes": 7266,
+   "eps_eff": 6.224501059923011,
+   "Z0": 50.73388566868588,
+   "wall_s": 0.7187711660008063
+  },
+  {
+   "lc_fine": 0.1,
+   "nodes": 10489,
+   "eps_eff": 6.2247302570504965,
+   "Z0": 50.8356246946413,
+   "wall_s": 1.266131149001012
+  },
+  {
+   "lc_fine": 0.1,
+   "half_width": 3000,
+   "h_air": 3000,
+   "nodes": 31608,
+   "eps_eff": 6.224704603275939,
+   "Z0": 50.83642673997342,
+   "wall_s": 5.873354212002596
+  },
+  {
+   "lc_fine": 0.05,
+   "half_width": 3000,
+   "h_air": 3000,
+   "nodes": 41691,
+   "eps_eff": 6.224707528053463,
+   "Z0": 50.870384284125834,
+   "wall_s": 9.567898518005677
+  }
+ ],
+ "qiskit_metal": {
+  "version": "0.10.2",
+  "poly_rows": 2,
+  "wall_s": 2.8433613250017515
+ },
+ "squadds": {
+  "rows": 22196,
+  "target": {
+   "qubit_frequency_GHz": 5.0,
+   "cavity_frequency_GHz": 7.0,
+   "kappa_kHz": 120,
+   "resonator_type": "quarter",
+   "anharmonicity_MHz": -250,
+   "g_MHz": 80
+  },
+  "closest": {
+   "qubit_frequency_GHz": 5.031569755909777,
+   "anharmonicity_MHz": -253.5647838173105,
+   "g_MHz": 76.82988426449202,
+   "cavity_frequency_GHz": 6.664177899190001,
+   "kappa_kHz": 129.1892815486,
+   "EC": 0.2260836957845767,
+   "EJ": 15.347592793843416,
+   "cross_to_ground": 81.00007,
+   "cross_to_claw": 4.67718,
+   "simulator_qubit": "Ansys HFSS",
+   "simulator_cavity_claw": "Ansys HFSS",
+   "group_qubit": "LFL",
+   "date_created_qubit": "2023-09-20-142548"
+  },
+  "cross_length": "170um",
+  "cavity_total_length": "3900um",
+  "wall_s": 5.709194978000596
+ }
+}

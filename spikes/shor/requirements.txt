@@ -1,0 +1,7 @@
+qiskit==2.6.3
+qiskit-aer==0.18.4
+mqt.qcec==3.12.1
+qualtran==0.7.0
+qrisp==0.8.2
+qiskit_qasm3_import
+pytest

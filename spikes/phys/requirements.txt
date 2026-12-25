@@ -1,0 +1,10 @@
+# Versions used in the 25 Dec 2026 run on Python 3.14.8 (Linux x86-64, CPU only)
+scqubits==5.0
+gdsfactory==9.51.0
+qpdk[models]==0.4.4
+scikit-fem==12.0.2
+gmsh==5.0.0          # needs system libglu1-mesa libxcursor1 libxinerama1 libxft2
+pytest==9.2.0
+# optional, used only by extras.py
+# SQuADDS==0.5.5     # heavy; pulls quantum-metal 0.10.2 and pyaedt (pydantic conflict warning)
+# palace-solver==0.20.0.post2

@@ -1,0 +1,33 @@
+{
+  "intent": {
+    "kind": "ghz",
+    "width": 3
+  },
+  "target": "hex",
+  "level": 3,
+  "logical": 3,
+  "physical": 4,
+  "mapping": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "depth": 8,
+  "cx": 5,
+  "logical_t_or_tdg": 0,
+  "qcec": "equivalent_up_to_global_phase",
+  "counts": {
+    "111": 2027,
+    "000": 2069
+  },
+  "ms": {
+    "parse_intent": 0.01,
+    "build": 0.063,
+    "t_count": 1.479,
+    "lower": 5.895,
+    "verify": 7.711,
+    "simulate": 6.364,
+    "emit": 0.846
+  }
+}

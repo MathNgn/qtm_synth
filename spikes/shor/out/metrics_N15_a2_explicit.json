@@ -1,0 +1,132 @@
+{
+ "intent": {
+  "algorithm": "shor",
+  "N": 15,
+  "a": 2,
+  "level": "logical"
+ },
+ "stages": {
+  "build_s": 0.004842000000053304,
+  "tcount_s": 0.20293027499997152
+ },
+ "logical": {
+  "qubits": 12,
+  "active_qubits": 12,
+  "depth": 31,
+  "twoq": 32,
+  "ops": {
+   "cp": 28,
+   "h": 16,
+   "ccx": 15,
+   "swap": 4,
+   "x": 1
+  },
+  "backend": "explicit"
+ },
+ "tcount": {
+  "t_exact_toffoli_like": 105,
+  "ccx": 15,
+  "cswap": 0,
+  "t_full_approx": 8031
+ },
+ "lowered": [
+  {
+   "target": "line",
+   "opt": 1,
+   "lower_s": 0.026299074999997174,
+   "qubits": 12,
+   "active_qubits": 12,
+   "depth": 411,
+   "twoq": 359,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.202985674,
+    "wall_s": 0.22494943700007752,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  },
+  {
+   "target": "line",
+   "opt": 3,
+   "lower_s": 0.026323021000052904,
+   "qubits": 12,
+   "active_qubits": 12,
+   "depth": 351,
+   "twoq": 237,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.852681544,
+    "wall_s": 0.8585706139999729,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   },
+   "ideal": {
+    "r_true": 4,
+    "p_order": 0.4892578125,
+    "p_factor": 0.4892578125,
+    "factors": [
+     [
+      3,
+      5
+     ]
+    ],
+    "shots": 2048
+   },
+   "sim_ideal_s": 0.16447985099989637,
+   "noisy": {
+    "r_true": 4,
+    "p_order": 0.2861328125,
+    "p_factor": 0.29248046875,
+    "factors": [
+     [
+      3,
+      5
+     ]
+    ],
+    "shots": 2048
+   },
+   "sim_noisy_s": 16.09903937199988
+  },
+  {
+   "target": "heavyhex",
+   "opt": 1,
+   "lower_s": 0.027816181999924083,
+   "qubits": 19,
+   "active_qubits": 12,
+   "depth": 420,
+   "twoq": 305,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.141744653,
+    "wall_s": 0.1587621600001512,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  },
+  {
+   "target": "heavyhex",
+   "opt": 3,
+   "lower_s": 0.02953916800015577,
+   "qubits": 19,
+   "active_qubits": 12,
+   "depth": 346,
+   "twoq": 230,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.353073937,
+    "wall_s": 0.36416495000003124,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  }
+ ]
+}

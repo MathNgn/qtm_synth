@@ -1,0 +1,209 @@
+{
+ "intent": {
+  "device": "transmon_readout",
+  "f01_GHz": 5.0,
+  "anharmonicity_MHz": -250,
+  "resonator_GHz": 7.0,
+  "g_MHz": 80
+ },
+ "targets": {
+  "EJ_GHz": 15.347562702803444,
+  "EC_GHz": 0.2231102485156791,
+  "EJ_over_EC": 68.78914260957802,
+  "C_sigma_fF": 86.81909259447524,
+  "LJ_nH": 10.650649615976004,
+  "f01_GHz": 5.000000000000004,
+  "alpha_MHz": -250.0,
+  "err_f01_kHz": 4.440892098500626e-09,
+  "err_alpha_kHz": 0.0,
+  "provenance": "solved"
+ },
+ "caps_fF": {
+  "c_ag": 62.141815019230506,
+  "c_bg": 72.79317444825416,
+  "c_ab": 50.19058893083,
+  "c_ar": 26.206446470760003,
+  "c_br": 2.0957373717765,
+  "provenance": "fem-lookup",
+  "plate_len_um": 394.0
+ },
+ "cpw_analytic": {
+  "w_um": 10.0,
+  "s_um": 6.0,
+  "h_um": 500.0,
+  "t_um": 0.19999999999999998,
+  "eps_r": 11.45,
+  "eps_eff": 6.065191244680569,
+  "Z0": 49.312798842593466,
+  "provenance": "analytic"
+ },
+ "cpw_fem_local": {
+  "nodes": 7266,
+  "elements": 14360,
+  "mesh_s": 0.114779230003478,
+  "C_diel": 1.6403383700006717e-10,
+  "C_vac": 2.635292940284214e-11,
+  "eps_eff": 6.224501059923011,
+  "Z0": 50.73388566868588,
+  "wall_s": 0.7367851080052787
+ },
+ "design_nominal": {
+  "resonator_length_um": 4165.336478535261,
+  "LJ_nH": 10.197002516067181,
+  "plate_len_um": 394.0
+ },
+ "check_nominal": {
+  "pass": false,
+  "certified": false,
+  "cap_provenance": "fem-lookup",
+  "items": {
+   "f01_MHz": {
+    "error": -0.19812868237778503,
+    "tol": 20.0,
+    "pass": true
+   },
+   "anharmonicity_MHz": {
+    "error": 16.086400161292147,
+    "tol": 25.0,
+    "pass": true
+   },
+   "resonator_MHz": {
+    "error": 0.18413677006634543,
+    "tol": 20.0,
+    "pass": true
+   },
+   "g_frac": {
+    "error": 1.2469316327534372,
+    "tol": 0.15,
+    "pass": false
+   }
+  },
+  "achieved": {
+   "EC_GHz": 0.2142669893608697,
+   "EJ_GHz": 16.030349364847034,
+   "C_sigma_fF": 90.40230313795874,
+   "f_r_bare_GHz": 7.306146430977495,
+   "f_r_loaded_GHz": 6.987174079794822,
+   "f_r_lumped_GHz": 7.084120880051474,
+   "C_r_fF": 346.94608276055305,
+   "g_n_GHz": 0.14536853373614725,
+   "g_lin_MHz": 179.75453062027498,
+   "beta": 0.05940349519109456,
+   "f01_GHz": 4.999801871317622,
+   "alpha_MHz": -233.91359983870785,
+   "f_r_dressed_GHz": 7.000184136770066,
+   "chi_full_MHz": -4.484206484349329,
+   "chi_pert_MHz": -3.657275345089526,
+   "f01_bare_GHz": 5.017829678857744,
+   "alpha_bare_MHz": -238.74743543048106
+  }
+ },
+ "design": {
+  "resonator_length_um": 4224.403449427631,
+  "LJ_nH": 10.362619806989068,
+  "plate_len_um": 55.451406951938594,
+  "geometry": "qpdk double_pad_transmon_with_bbox 250x400 gap15 + plate 20xL, shorted lambda/4 CPW"
+ },
+ "check": {
+  "pass": true,
+  "certified": false,
+  "cap_provenance": "extrapolated",
+  "items": {
+   "f01_MHz": {
+    "error": -0.007814632745350991,
+    "tol": 20.0,
+    "pass": true
+   },
+   "anharmonicity_MHz": {
+    "error": 8.964837029068917,
+    "tol": 25.0,
+    "pass": true
+   },
+   "resonator_MHz": {
+    "error": 0.01046749400046565,
+    "tol": 20.0,
+    "pass": true
+   },
+   "g_frac": {
+    "error": 0.0002838959082609449,
+    "tol": 0.15,
+    "pass": true
+   }
+  },
+  "achieved": {
+   "EC_GHz": 0.2167938063605851,
+   "EJ_GHz": 15.774149380307723,
+   "C_sigma_fF": 89.34862877236142,
+   "f_r_bare_GHz": 7.20398953622531,
+   "f_r_loaded_GHz": 6.997454616333843,
+   "f_r_lumped_GHz": 7.093990972615536,
+   "C_r_fF": 351.86598641713493,
+   "g_n_GHz": 0.0651667389642221,
+   "g_lin_MHz": 80.02271167266088,
+   "beta": 0.026454680003777743,
+   "f01_GHz": 4.999992185367255,
+   "alpha_MHz": -241.03516297093108,
+   "f_r_dressed_GHz": 7.0000104674940005,
+   "chi_full_MHz": -0.9017684340761889,
+   "chi_pert_MHz": -0.7171723586456801,
+   "f01_bare_GHz": 5.0035407687883815,
+   "alpha_bare_MHz": -242.00325942581992
+  }
+ },
+ "layout": {
+  "cell": "transmon_with_resonator_and_probeline_Qdouble_pad_trans_900efdfd",
+  "w_um": 1410.9389999999999,
+  "h_um": 1694.5,
+  "gds": "out/transmon_readout.gds",
+  "png": "out/transmon_readout.png",
+  "wall_s": 2.11756023199996
+ },
+ "sparam": {
+  "dips_GHz_dB": [
+   [
+    5.1779,
+    -2.411774214442663
+   ],
+   [
+    6.90855,
+    -33.74223935062141
+   ]
+  ],
+  "note": "linear circuit, nominal 394 um plate only, LJ as designed",
+  "provenance": "circuit"
+ },
+ "sparam_nominal": {
+  "dips_GHz_dB": [
+   [
+    5.2199,
+    -0.14576690370684642
+   ],
+   [
+    7.00285,
+    -34.6301885313246
+   ]
+  ],
+  "note": "linear circuit, nominal 394 um plate only, LJ as designed",
+  "provenance": "circuit"
+ },
+ "eps_eff_sensitivity": {
+  "f_r_shift_if_fem_zero_thickness_eps_MHz": -90.15958861681817
+ },
+ "required_vs_achieved": {
+  "C_sigma_req_fF": 86.81909259447524,
+  "C_sigma_ach_fF": 89.34862877236142,
+  "LJ_req_nH": 10.650649615976004,
+  "LJ_design_nH": 10.362619806989068
+ },
+ "wall_s": {
+  "1_scqubits_targets": 1.2238633480010321,
+  "3a_fem_lookup": 4.045272900002601,
+  "3b_cpw_analytic": 0.5091898180035059,
+  "3c_cpw_fem_local": 0.7650299680026365,
+  "design_nominal": 8.20444124200003,
+  "design_tuned": 1.5211073169994052,
+  "4_hamiltonian_check": 0.006026823000865988,
+  "2_layout": 2.117571361006412,
+  "3d_sax_sparam": 2.1939245219982695
+ }
+}

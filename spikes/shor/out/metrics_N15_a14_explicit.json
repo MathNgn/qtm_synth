@@ -1,0 +1,122 @@
+{
+ "intent": {
+  "algorithm": "shor",
+  "N": 15,
+  "a": 14,
+  "level": "logical"
+ },
+ "stages": {
+  "build_s": 0.0017204410000886128,
+  "tcount_s": 0.16050443200015252
+ },
+ "logical": {
+  "qubits": 12,
+  "active_qubits": 12,
+  "depth": 21,
+  "twoq": 36,
+  "ops": {
+   "cp": 28,
+   "h": 16,
+   "swap": 4,
+   "cx": 4,
+   "x": 1
+  },
+  "backend": "explicit"
+ },
+ "tcount": {
+  "t_exact_toffoli_like": 0,
+  "ccx": 0,
+  "cswap": 0,
+  "t_full_approx": 7926
+ },
+ "lowered": [
+  {
+   "target": "line",
+   "opt": 1,
+   "lower_s": 0.0066935049999301555,
+   "qubits": 12,
+   "active_qubits": 12,
+   "depth": 160,
+   "twoq": 186,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.059854451,
+    "wall_s": 0.06441591599991625,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  },
+  {
+   "target": "line",
+   "opt": 3,
+   "lower_s": 0.019150344999843583,
+   "qubits": 12,
+   "active_qubits": 12,
+   "depth": 96,
+   "twoq": 96,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.1525541,
+    "wall_s": 0.15713908400016408,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   },
+   "ideal": {
+    "r_true": 2,
+    "p_order": 0.517578125,
+    "p_factor": 0.0,
+    "factors": [],
+    "shots": 2048
+   },
+   "sim_ideal_s": 0.07820935199993073,
+   "noisy": {
+    "r_true": 2,
+    "p_order": 0.3125,
+    "p_factor": 0.0,
+    "factors": [],
+    "shots": 2048
+   },
+   "sim_noisy_s": 8.39738049399989
+  },
+  {
+   "target": "heavyhex",
+   "opt": 1,
+   "lower_s": 0.011828084999933708,
+   "qubits": 19,
+   "active_qubits": 14,
+   "depth": 150,
+   "twoq": 159,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.063866683,
+    "wall_s": 0.0711135930000637,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  },
+  {
+   "target": "heavyhex",
+   "opt": 3,
+   "lower_s": 0.01740432399992642,
+   "qubits": 19,
+   "active_qubits": 12,
+   "depth": 119,
+   "twoq": 104,
+   "qcec": {
+    "verdict": "equivalent_up_to_global_phase",
+    "check_time_s": 0.112002168,
+    "wall_s": 0.11646481899992978,
+    "checkers": {
+     "decision_diagram_simulation": "equivalent_up_to_phase",
+     "decision_diagram_alternating": "equivalent_up_to_global_phase"
+    }
+   }
+  }
+ ]
+}
