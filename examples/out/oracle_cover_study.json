@@ -1,0 +1,5596 @@
+{
+ "meta": {
+  "transpile": "two-qubit counts after transpile(basis rz,sx,x,cx; optimization_level 2; seed_transpiler 7; qubits_initially_zero False; no coupling map)",
+  "topospine": {
+   "version": "0.2.0",
+   "commit": "b4776634c33d12869e2985783e9113cea5bbb7e4"
+  },
+  "python": "3.14.8",
+  "summary": {
+   "functions": 55,
+   "functions with every variant passing every check": 55,
+   "best variant counts": {
+    "minterm": 3,
+    "dsop": 4,
+    "sop_ie": 1,
+    "pprm": 9,
+    "fprm": 3,
+    "diagonal": 35
+   },
+   "best cube-based variant counts": {
+    "minterm": 6,
+    "dsop": 11,
+    "sop_ie": 2,
+    "pprm": 7,
+    "fprm": 9,
+    "esop": 20
+   },
+   "functions where dsop (minimized cover made disjoint) is worse than baseline": 0,
+   "functions where the minimum SOP cover was already disjoint (no DC)": 21,
+   "functions with SOP minimum certified": 55,
+   "functions with a TopoSpine output rejected or contradicted": 5,
+   "espresso_horn_minimize outcomes": {
+    "certified, confirmed": 50,
+    "false certificate": 4,
+    "wrong cover": 1
+   },
+   "wall seconds": 71.0
+  }
+ },
+ "rows": [
+  {
+   "name": "random d=0.1 s=0",
+   "n": 3,
+   "on": 1,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 6,
+   "variants": {
+    "minterm": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 9,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "minterm",
+   "best_two_qubit": 6,
+   "best_cube_method": "minterm",
+   "best_cube_two_qubit": 6,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.29
+  },
+  {
+   "name": "random d=0.1 s=1",
+   "n": 3,
+   "on": 1,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 6,
+   "variants": {
+    "minterm": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 9,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "minterm",
+   "best_two_qubit": 6,
+   "best_cube_method": "minterm",
+   "best_cube_two_qubit": 6,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.15
+  },
+  {
+   "name": "random d=0.25 s=0",
+   "n": 3,
+   "on": 2,
+   "dc": 0,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 12,
+   "variants": {
+    "minterm": {
+     "n_cubes": 2,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 6,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 5,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 2,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 2,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.12
+  },
+  {
+   "name": "random d=0.25 s=1",
+   "n": 3,
+   "on": 1,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 6,
+   "variants": {
+    "minterm": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 2,
+     "two_qubit": 7,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "minterm",
+   "best_two_qubit": 6,
+   "best_cube_method": "minterm",
+   "best_cube_two_qubit": 6,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.13
+  },
+  {
+   "name": "random d=0.5 s=0",
+   "n": 3,
+   "on": 4,
+   "dc": 0,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 24,
+   "variants": {
+    "minterm": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 5,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 2,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 2,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.13
+  },
+  {
+   "name": "random d=0.5 s=1",
+   "n": 3,
+   "on": 4,
+   "dc": 0,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "minimize_cube_array",
+    "topospine_findings": [
+     "espresso_horn returned a wrong cover: missed ON [4], touched OFF []"
+    ]
+   },
+   "topospine_espresso_horn": "wrong cover",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 24,
+   "variants": {
+    "minterm": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 4,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 4,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 2,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 2,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.14
+  },
+  {
+   "name": "random d=0.75 s=0",
+   "n": 3,
+   "on": 6,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 36,
+   "variants": {
+    "minterm": {
+     "n_cubes": 6,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 5,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 2,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 4,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 2,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 2,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.15
+  },
+  {
+   "name": "random d=0.75 s=1",
+   "n": 3,
+   "on": 7,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 42,
+   "variants": {
+    "minterm": {
+     "n_cubes": 7,
+     "two_qubit": 42,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 4,
+     "two_qubit": 9,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 5,
+     "two_qubit": 8,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "fprm",
+   "best_two_qubit": 6,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 6,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.16
+  },
+  {
+   "name": "random d=0.1 s=0",
+   "n": 4,
+   "on": 1,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 14,
+   "variants": {
+    "minterm": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 16,
+     "two_qubit": 42,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "minterm",
+   "best_cube_two_qubit": 14,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.16
+  },
+  {
+   "name": "random d=0.1 s=1",
+   "n": 4,
+   "on": 1,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 14,
+   "variants": {
+    "minterm": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 4,
+     "two_qubit": 25,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "minterm",
+   "best_cube_two_qubit": 14,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.14
+  },
+  {
+   "name": "random d=0.25 s=0",
+   "n": 4,
+   "on": 2,
+   "dc": 0,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 28,
+   "variants": {
+    "minterm": {
+     "n_cubes": 2,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 6,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 10,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 10,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 8,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 8,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 10,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.18
+  },
+  {
+   "name": "random d=0.25 s=1",
+   "n": 4,
+   "on": 5,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 70,
+   "variants": {
+    "minterm": {
+     "n_cubes": 5,
+     "two_qubit": 70,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 26,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 10,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 6,
+     "two_qubit": 17,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 4,
+     "two_qubit": 17,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 17,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.21
+  },
+  {
+   "name": "random d=0.5 s=0",
+   "n": 4,
+   "on": 6,
+   "dc": 0,
+   "sop": {
+    "cubes": 4,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 84,
+   "variants": {
+    "minterm": {
+     "n_cubes": 6,
+     "two_qubit": 84,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 4,
+     "two_qubit": 40,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 4,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 5,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 13,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 12,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 13,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.27
+  },
+  {
+   "name": "random d=0.5 s=1",
+   "n": 4,
+   "on": 9,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 126,
+   "variants": {
+    "minterm": {
+     "n_cubes": 9,
+     "two_qubit": 126,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 16,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 4,
+     "two_qubit": 22,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 6,
+     "two_qubit": 20,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 5,
+     "two_qubit": 16,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 16,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 16,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.22
+  },
+  {
+   "name": "random d=0.75 s=0",
+   "n": 4,
+   "on": 14,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 196,
+   "variants": {
+    "minterm": {
+     "n_cubes": 14,
+     "two_qubit": 196,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 4,
+     "two_qubit": 9,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 5,
+     "two_qubit": 8,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "fprm",
+   "best_two_qubit": 6,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 6,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.23
+  },
+  {
+   "name": "random d=0.75 s=1",
+   "n": 4,
+   "on": 9,
+   "dc": 0,
+   "sop": {
+    "cubes": 4,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 126,
+   "variants": {
+    "minterm": {
+     "n_cubes": 9,
+     "two_qubit": 126,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 4,
+     "two_qubit": 25,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 6,
+     "two_qubit": 18,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 5,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 15,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.24
+  },
+  {
+   "name": "random d=0.1 s=0",
+   "n": 5,
+   "on": 1,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 36,
+   "variants": {
+    "minterm": {
+     "n_cubes": 1,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 93,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 36,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 30,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 30,
+   "best_cube_method": "minterm",
+   "best_cube_two_qubit": 36,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.23
+  },
+  {
+   "name": "random d=0.1 s=1",
+   "n": 5,
+   "on": 4,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 144,
+   "variants": {
+    "minterm": {
+     "n_cubes": 4,
+     "two_qubit": 144,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 86,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 86,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 2,
+     "two_qubit": 20,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 20,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 20,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 26,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 20,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 20,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.24
+  },
+  {
+   "name": "random d=0.25 s=0",
+   "n": 5,
+   "on": 3,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 108,
+   "variants": {
+    "minterm": {
+     "n_cubes": 3,
+     "two_qubit": 108,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 108,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 108,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 10,
+     "two_qubit": 115,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 16,
+     "two_qubit": 90,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 6,
+     "two_qubit": 74,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 30,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 30,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 74,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.33
+  },
+  {
+   "name": "random d=0.25 s=1",
+   "n": 5,
+   "on": 9,
+   "dc": 0,
+   "sop": {
+    "cubes": 5,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 324,
+   "variants": {
+    "minterm": {
+     "n_cubes": 9,
+     "two_qubit": 324,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 5,
+     "two_qubit": 92,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 5,
+     "two_qubit": 92,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 16,
+     "two_qubit": 121,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 12,
+     "two_qubit": 71,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 6,
+     "two_qubit": 66,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 30,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 30,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 66,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.76
+  },
+  {
+   "name": "random d=0.5 s=0",
+   "n": 5,
+   "on": 10,
+   "dc": 0,
+   "sop": {
+    "cubes": 5,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 360,
+   "variants": {
+    "minterm": {
+     "n_cubes": 10,
+     "two_qubit": 360,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 5,
+     "two_qubit": 106,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 5,
+     "two_qubit": 106,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 10,
+     "two_qubit": 58,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 9,
+     "two_qubit": 47,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 5,
+     "two_qubit": 35,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 26,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 26,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 35,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.87
+  },
+  {
+   "name": "random d=0.5 s=1",
+   "n": 5,
+   "on": 12,
+   "dc": 0,
+   "sop": {
+    "cubes": 8,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 432,
+   "variants": {
+    "minterm": {
+     "n_cubes": 12,
+     "two_qubit": 432,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 8,
+     "two_qubit": 200,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 8,
+     "two_qubit": 156,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 19,
+     "two_qubit": 90,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 15,
+     "two_qubit": 73,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 8,
+     "two_qubit": 64,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 28,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 64,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 1.2
+  },
+  {
+   "name": "random d=0.75 s=0",
+   "n": 5,
+   "on": 24,
+   "dc": 0,
+   "sop": {
+    "cubes": 7,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "minimize_cube_array",
+    "topospine_findings": [
+     "espresso_horn claimed certified optimal at cost 8 but an exact minimum of 7 exists"
+    ]
+   },
+   "topospine_espresso_horn": "false certificate",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 864,
+   "variants": {
+    "minterm": {
+     "n_cubes": 24,
+     "two_qubit": 864,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 8,
+     "two_qubit": 125,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 8,
+     "two_qubit": 116,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 15,
+     "two_qubit": 68,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 11,
+     "two_qubit": 59,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 6,
+     "two_qubit": 46,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 24,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 46,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.64
+  },
+  {
+   "name": "random d=0.75 s=1",
+   "n": 5,
+   "on": 24,
+   "dc": 0,
+   "sop": {
+    "cubes": 8,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 864,
+   "variants": {
+    "minterm": {
+     "n_cubes": 24,
+     "two_qubit": 864,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 9,
+     "two_qubit": 149,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 9,
+     "two_qubit": 180,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 13,
+     "two_qubit": 52,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 9,
+     "two_qubit": 45,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 6,
+     "two_qubit": 33,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 24,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 33,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.62
+  },
+  {
+   "name": "random d=0.1 s=0",
+   "n": 6,
+   "on": 5,
+   "dc": 0,
+   "sop": {
+    "cubes": 5,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 400,
+   "variants": {
+    "minterm": {
+     "n_cubes": 5,
+     "two_qubit": 400,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 5,
+     "two_qubit": 400,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 5,
+     "two_qubit": 400,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 16,
+     "two_qubit": 290,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 10,
+     "two_qubit": 222,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 5,
+     "two_qubit": 147,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 147,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 1.27
+  },
+  {
+   "name": "random d=0.1 s=1",
+   "n": 6,
+   "on": 7,
+   "dc": 0,
+   "sop": {
+    "cubes": 6,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 560,
+   "variants": {
+    "minterm": {
+     "n_cubes": 7,
+     "two_qubit": 560,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 6,
+     "two_qubit": 420,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 6,
+     "two_qubit": 420,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 30,
+     "two_qubit": 240,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 30,
+     "two_qubit": 240,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 10,
+     "two_qubit": 182,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 182,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 1.55
+  },
+  {
+   "name": "random d=0.25 s=0",
+   "n": 6,
+   "on": 19,
+   "dc": 0,
+   "sop": {
+    "cubes": 10,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 1520,
+   "variants": {
+    "minterm": {
+     "n_cubes": 19,
+     "two_qubit": 1520,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 10,
+     "two_qubit": 374,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 10,
+     "two_qubit": 368,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 30,
+     "two_qubit": 302,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 24,
+     "two_qubit": 187,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 10,
+     "two_qubit": 154,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 154,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 2.35
+  },
+  {
+   "name": "random d=0.25 s=1",
+   "n": 6,
+   "on": 16,
+   "dc": 0,
+   "sop": {
+    "cubes": 10,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 1280,
+   "variants": {
+    "minterm": {
+     "n_cubes": 16,
+     "two_qubit": 1280,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 10,
+     "two_qubit": 440,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 10,
+     "two_qubit": 440,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 26,
+     "two_qubit": 170,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 22,
+     "two_qubit": 153,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 12,
+     "two_qubit": 112,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 112,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 2.56
+  },
+  {
+   "name": "random d=0.5 s=0",
+   "n": 6,
+   "on": 38,
+   "dc": 0,
+   "sop": {
+    "cubes": 15,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 3040,
+   "variants": {
+    "minterm": {
+     "n_cubes": 38,
+     "two_qubit": 3040,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 15,
+     "two_qubit": 622,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 17,
+     "two_qubit": 656,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 31,
+     "two_qubit": 214,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 25,
+     "two_qubit": 198,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 12,
+     "two_qubit": 110,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 110,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 4.57
+  },
+  {
+   "name": "random d=0.5 s=1",
+   "n": 6,
+   "on": 27,
+   "dc": 0,
+   "sop": {
+    "cubes": 13,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "minimize_cube_array",
+    "topospine_findings": [
+     "espresso_horn claimed certified optimal at cost 14 but an exact minimum of 13 exists"
+    ]
+   },
+   "topospine_espresso_horn": "false certificate",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 2160,
+   "variants": {
+    "minterm": {
+     "n_cubes": 27,
+     "two_qubit": 2160,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 13,
+     "two_qubit": 314,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 14,
+     "two_qubit": 442,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 30,
+     "two_qubit": 235,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 26,
+     "two_qubit": 239,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 13,
+     "two_qubit": 167,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 167,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 3.74
+  },
+  {
+   "name": "random d=0.75 s=0",
+   "n": 6,
+   "on": 57,
+   "dc": 0,
+   "sop": {
+    "cubes": 9,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 4560,
+   "variants": {
+    "minterm": {
+     "n_cubes": 57,
+     "two_qubit": 4560,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 12,
+     "two_qubit": 496,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 14,
+     "two_qubit": 518,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 43,
+     "two_qubit": 349,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 15,
+     "two_qubit": 170,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 8,
+     "two_qubit": 156,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 156,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 7.07
+  },
+  {
+   "name": "random d=0.75 s=1",
+   "n": 6,
+   "on": 50,
+   "dc": 0,
+   "sop": {
+    "cubes": 11,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 4000,
+   "variants": {
+    "minterm": {
+     "n_cubes": 50,
+     "two_qubit": 4000,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 13,
+     "two_qubit": 312,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 16,
+     "two_qubit": 330,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 30,
+     "two_qubit": 215,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 21,
+     "two_qubit": 170,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 9,
+     "two_qubit": 103,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 58,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 58,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 103,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 5.51
+  },
+  {
+   "name": "parity n=3",
+   "n": 3,
+   "on": 4,
+   "dc": 0,
+   "sop": {
+    "cubes": 4,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 24,
+   "variants": {
+    "minterm": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 3,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 4,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 0,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 0,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.28
+  },
+  {
+   "name": "threshold weight>=2",
+   "n": 3,
+   "on": 4,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 24,
+   "variants": {
+    "minterm": {
+     "n_cubes": 4,
+     "two_qubit": 24,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 12,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 3,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 3,
+     "two_qubit": 3,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 3,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 3,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 4,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "sop_ie",
+   "best_two_qubit": 3,
+   "best_cube_method": "sop_ie",
+   "best_cube_two_qubit": 3,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.16
+  },
+  {
+   "name": "parity n=4",
+   "n": 4,
+   "on": 8,
+   "dc": 0,
+   "sop": {
+    "cubes": 8,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 112,
+   "variants": {
+    "minterm": {
+     "n_cubes": 8,
+     "two_qubit": 112,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 8,
+     "two_qubit": 112,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 8,
+     "two_qubit": 112,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 4,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 4,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 4,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 6,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 0,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 0,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.55
+  },
+  {
+   "name": "threshold weight>=2",
+   "n": 4,
+   "on": 11,
+   "dc": 0,
+   "sop": {
+    "cubes": 6,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 154,
+   "variants": {
+    "minterm": {
+     "n_cubes": 11,
+     "two_qubit": 154,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 6,
+     "two_qubit": 54,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 7,
+     "two_qubit": 19,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 7,
+     "two_qubit": 19,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 7,
+     "two_qubit": 19,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 7,
+     "two_qubit": 19,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "sop_ie",
+   "best_cube_two_qubit": 19,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.41
+  },
+  {
+   "name": "parity n=5",
+   "n": 5,
+   "on": 16,
+   "dc": 0,
+   "sop": {
+    "cubes": 16,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 576,
+   "variants": {
+    "minterm": {
+     "n_cubes": 16,
+     "two_qubit": 576,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 16,
+     "two_qubit": 576,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 16,
+     "two_qubit": 576,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 5,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 5,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 5,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 8,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 0,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 0,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.95
+  },
+  {
+   "name": "threshold weight>=3",
+   "n": 5,
+   "on": 16,
+   "dc": 0,
+   "sop": {
+    "cubes": 10,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 576,
+   "variants": {
+    "minterm": {
+     "n_cubes": 16,
+     "two_qubit": 576,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 10,
+     "two_qubit": 264,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 10,
+     "two_qubit": 100,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 15,
+     "two_qubit": 122,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 21,
+     "two_qubit": 97,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 10,
+     "two_qubit": 80,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 28,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 80,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 1.05
+  },
+  {
+   "name": "parity n=6",
+   "n": 6,
+   "on": 32,
+   "dc": 0,
+   "sop": {
+    "cubes": 32,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 2560,
+   "variants": {
+    "minterm": {
+     "n_cubes": 32,
+     "two_qubit": 2560,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 32,
+     "two_qubit": 2560,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 32,
+     "two_qubit": 2560,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 6,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 6,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 6,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 10,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "pprm",
+   "best_two_qubit": 0,
+   "best_cube_method": "pprm",
+   "best_cube_two_qubit": 0,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 6.09
+  },
+  {
+   "name": "threshold weight>=3",
+   "n": 6,
+   "on": 42,
+   "dc": 0,
+   "sop": {
+    "cubes": 20,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 3360,
+   "variants": {
+    "minterm": {
+     "n_cubes": 42,
+     "two_qubit": 3360,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 20,
+     "two_qubit": 968,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 20,
+     "two_qubit": 238,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 35,
+     "two_qubit": 310,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 16,
+     "two_qubit": 210,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 16,
+     "two_qubit": 210,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 210,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 5.1
+  },
+  {
+   "name": "x<5",
+   "n": 4,
+   "on": 5,
+   "dc": 0,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 70,
+   "variants": {
+    "minterm": {
+     "n_cubes": 5,
+     "two_qubit": 70,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 32,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 15,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.37
+  },
+  {
+   "name": "x<11",
+   "n": 5,
+   "on": 11,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 396,
+   "variants": {
+    "minterm": {
+     "n_cubes": 11,
+     "two_qubit": 396,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 51,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 51,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 75,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 4,
+     "two_qubit": 42,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 42,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 30,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 30,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 42,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.61
+  },
+  {
+   "name": "x<23",
+   "n": 6,
+   "on": 23,
+   "dc": 0,
+   "sop": {
+    "cubes": 4,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 1840,
+   "variants": {
+    "minterm": {
+     "n_cubes": 23,
+     "two_qubit": 1840,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 4,
+     "two_qubit": 115,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 5,
+     "two_qubit": 141,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 141,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 4,
+     "two_qubit": 86,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 86,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 86,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 2.16
+  },
+  {
+   "name": "x<32",
+   "n": 6,
+   "on": 32,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 2560,
+   "variants": {
+    "minterm": {
+     "n_cubes": 32,
+     "two_qubit": 2560,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 2,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "dsop",
+   "best_two_qubit": 0,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 0,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 2.51
+  },
+  {
+   "name": "block [4,12)",
+   "n": 4,
+   "on": 8,
+   "dc": 0,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 112,
+   "variants": {
+    "minterm": {
+     "n_cubes": 8,
+     "two_qubit": 112,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 2,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 0,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "dsop",
+   "best_two_qubit": 0,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 0,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.24
+  },
+  {
+   "name": "block [6,14)",
+   "n": 5,
+   "on": 8,
+   "dc": 0,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 288,
+   "variants": {
+    "minterm": {
+     "n_cubes": 8,
+     "two_qubit": 288,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 34,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 34,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 4,
+     "two_qubit": 8,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 2,
+     "two_qubit": 7,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 7,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "fprm",
+   "best_two_qubit": 7,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 7,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.25
+  },
+  {
+   "name": "block [16,32)",
+   "n": 6,
+   "on": 16,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 1280,
+   "variants": {
+    "minterm": {
+     "n_cubes": 16,
+     "two_qubit": 1280,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 2,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "dsop",
+   "best_two_qubit": 1,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 1,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.91
+  },
+  {
+   "name": "block [9,21)",
+   "n": 6,
+   "on": 12,
+   "dc": 0,
+   "sop": {
+    "cubes": 5,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 960,
+   "variants": {
+    "minterm": {
+     "n_cubes": 12,
+     "two_qubit": 960,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 5,
+     "two_qubit": 208,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 6,
+     "two_qubit": 234,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 32,
+     "two_qubit": 275,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 8,
+     "two_qubit": 96,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 5,
+     "two_qubit": 80,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 80,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 1.28
+  },
+  {
+   "name": "subcube x0 & ~x2",
+   "n": 4,
+   "on": 4,
+   "dc": 0,
+   "sop": {
+    "cubes": 1,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "sop_cover_is_disjoint": true,
+   "baseline_two_qubit": 56,
+   "variants": {
+    "minterm": {
+     "n_cubes": 4,
+     "two_qubit": 56,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 2,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 1,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 1,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "dsop",
+   "best_two_qubit": 1,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 1,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.23
+  },
+  {
+   "name": "x<5 on domain [0,10)",
+   "n": 4,
+   "on": 5,
+   "dc": 6,
+   "sop": {
+    "cubes": 2,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "completion": {
+    "on": 5,
+    "agrees_on_care_set": true
+   },
+   "sop_without_dc": 2,
+   "best_two_qubit_without_dc": 14,
+   "best_method_without_dc": "diagonal",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 70,
+   "variants": {
+    "minterm": {
+     "n_cubes": 5,
+     "two_qubit": 70,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 2,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 2,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 32,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 3,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 2,
+     "two_qubit": 15,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 14,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 14,
+   "best_cube_method": "dsop",
+   "best_cube_two_qubit": 15,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.34
+  },
+  {
+   "name": "x<11 on domain [0,20)",
+   "n": 5,
+   "on": 11,
+   "dc": 12,
+   "sop": {
+    "cubes": 3,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "completion": {
+    "on": 11,
+    "agrees_on_care_set": true
+   },
+   "sop_without_dc": 3,
+   "best_two_qubit_without_dc": 30,
+   "best_method_without_dc": "diagonal",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 396,
+   "variants": {
+    "minterm": {
+     "n_cubes": 11,
+     "two_qubit": 396,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 3,
+     "two_qubit": 51,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 3,
+     "two_qubit": 51,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 75,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 4,
+     "two_qubit": 42,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 42,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 30,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 30,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 42,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.75
+  },
+  {
+   "name": "x<23 on domain [0,40)",
+   "n": 6,
+   "on": 23,
+   "dc": 24,
+   "sop": {
+    "cubes": 4,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "completion": {
+    "on": 23,
+    "agrees_on_care_set": true
+   },
+   "sop_without_dc": 4,
+   "best_two_qubit_without_dc": 62,
+   "best_method_without_dc": "diagonal",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 1840,
+   "variants": {
+    "minterm": {
+     "n_cubes": 23,
+     "two_qubit": 1840,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 4,
+     "two_qubit": 115,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 5,
+     "two_qubit": 141,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 8,
+     "two_qubit": 141,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 4,
+     "two_qubit": 86,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 3,
+     "two_qubit": 86,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "fprm",
+   "best_cube_two_qubit": 86,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 3.23
+  },
+  {
+   "name": "random d=0.4 on domain [0,20)",
+   "n": 5,
+   "on": 10,
+   "dc": 12,
+   "sop": {
+    "cubes": 5,
+    "method": "qm",
+    "certified_optimal": true,
+    "solver": "qm (TopoSpine cover was larger)",
+    "topospine_findings": [
+     "espresso_horn claimed certified optimal at cost 6 but an exact minimum of 5 exists",
+     "espresso_horn cover has 6 cubes; exact minimum is 5"
+    ]
+   },
+   "topospine_espresso_horn": "false certificate",
+   "completion": {
+    "on": 16,
+    "agrees_on_care_set": true
+   },
+   "sop_without_dc": 5,
+   "best_two_qubit_without_dc": 28,
+   "best_method_without_dc": "diagonal",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 576,
+   "variants": {
+    "minterm": {
+     "n_cubes": 16,
+     "two_qubit": 576,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 5,
+     "two_qubit": 46,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 5,
+     "two_qubit": 57,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 16,
+     "two_qubit": 65,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 8,
+     "two_qubit": 35,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 4,
+     "two_qubit": 34,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 22,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 22,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 34,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 0.85
+  },
+  {
+   "name": "random d=0.4 on domain [0,40)",
+   "n": 6,
+   "on": 15,
+   "dc": 24,
+   "sop": {
+    "cubes": 6,
+    "method": "qm",
+    "certified_optimal": true,
+    "solver": "qm (TopoSpine cover was larger)",
+    "topospine_findings": [
+     "espresso_horn claimed certified optimal at cost 7 but an exact minimum of 6 exists",
+     "espresso_horn cover has 7 cubes; exact minimum is 6"
+    ]
+   },
+   "topospine_espresso_horn": "false certificate",
+   "completion": {
+    "on": 21,
+    "agrees_on_care_set": true
+   },
+   "sop_without_dc": 8,
+   "best_two_qubit_without_dc": 62,
+   "best_method_without_dc": "diagonal",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 1680,
+   "variants": {
+    "minterm": {
+     "n_cubes": 21,
+     "two_qubit": 1680,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 7,
+     "two_qubit": 176,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 7,
+     "two_qubit": 170,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 38,
+     "two_qubit": 337,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 17,
+     "two_qubit": 142,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 8,
+     "two_qubit": 133,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 62,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 62,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 133,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 3.56
+  },
+  {
+   "name": "random d=0.4 on domain [0,24)",
+   "n": 6,
+   "on": 7,
+   "dc": 40,
+   "sop": {
+    "cubes": 6,
+    "method": "topospine",
+    "certified_optimal": true,
+    "solver": "espresso_horn",
+    "topospine_findings": []
+   },
+   "topospine_espresso_horn": "certified, confirmed",
+   "completion": {
+    "on": 20,
+    "agrees_on_care_set": true
+   },
+   "sop_without_dc": 6,
+   "best_two_qubit_without_dc": 62,
+   "best_method_without_dc": "diagonal",
+   "sop_cover_is_disjoint": false,
+   "baseline_two_qubit": 1600,
+   "variants": {
+    "minterm": {
+     "n_cubes": 20,
+     "two_qubit": 1600,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "dsop": {
+     "n_cubes": 6,
+     "two_qubit": 96,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "sop_ie": {
+     "n_cubes": 6,
+     "two_qubit": 96,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "pprm": {
+     "n_cubes": 15,
+     "two_qubit": 90,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "fprm": {
+     "n_cubes": 12,
+     "two_qubit": 66,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "esop": {
+     "n_cubes": 6,
+     "two_qubit": 56,
+     "ok": true,
+     "verdicts": {
+      "truth_table_xor": true,
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "qcec_bitflip_vs_baseline": "equivalent",
+      "exact_unitary": true
+     }
+    },
+    "diagonal": {
+     "n_cubes": null,
+     "two_qubit": 28,
+     "ok": true,
+     "verdicts": {
+      "qcec_vs_baseline": "equivalent_up_to_global_phase",
+      "exact_unitary": true
+     }
+    }
+   },
+   "best": "diagonal",
+   "best_two_qubit": 28,
+   "best_cube_method": "esop",
+   "best_cube_two_qubit": 56,
+   "dsop_worse_than_baseline": false,
+   "all_checks_ok": true,
+   "seconds": 2.71
+  }
+ ]
+}

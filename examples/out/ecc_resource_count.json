@@ -1,0 +1,93 @@
+{
+  "qualtran_reference": "Litinski 2023, arXiv:2306.08585",
+  "bloq": "qualtran.bloqs.cryptography.ecc.ECAdd(window_size=1)",
+  "concrete": [
+    {
+      "n": 8,
+      "p": 127,
+      "toffoli": 44,
+      "cswap": 2496,
+      "and_bloq": 7352,
+      "clifford": 48103,
+      "measurement": 7352,
+      "t": 0,
+      "toffoli_equivalent_ccz": 9892,
+      "extra_t": 0,
+      "seconds": 2.638,
+      "qubits": 133
+    },
+    {
+      "n": 16,
+      "p": 32749,
+      "toffoli": 84,
+      "cswap": 10112,
+      "and_bloq": 26776,
+      "clifford": 174243,
+      "measurement": 26776,
+      "t": 0,
+      "toffoli_equivalent_ccz": 36972,
+      "extra_t": 0,
+      "seconds": 4.11,
+      "qubits": 253
+    },
+    {
+      "n": 32,
+      "p": 2147483647,
+      "toffoli": 164,
+      "cswap": 40704,
+      "and_bloq": 101720,
+      "clifford": 660007,
+      "measurement": 101720,
+      "t": 0,
+      "toffoli_equivalent_ccz": 142588,
+      "extra_t": 0,
+      "seconds": 0.012,
+      "qubits": null,
+      "note": "not attempted (slow)"
+    }
+  ],
+  "symbolic": {
+    "toffoli": "5*n + 4",
+    "cswap": "8*n*(5*n - 1)",
+    "and_bloq": "94*n**2 + 172*n - 40",
+    "clifford": "602*n**2 + 1122*n - 207"
+  },
+  "symbolic_at_n256": {
+    "toffoli": 1284,
+    "cswap": 2619392,
+    "and_bloq": 6204376,
+    "clifford": 39739697,
+    "toffoli_equivalent_ccz": 8825052
+  },
+  "published_point_addition": [
+    {
+      "name": "Google/Babbush et al. low-gate (ZK-attested cap)",
+      "qubits": 1425,
+      "toffoli": 2100000.0,
+      "source": "https://eprint.iacr.org/2026/625 via https://quantum.starkware.co/research/ecdsa-resource-estimates"
+    },
+    {
+      "name": "Schrottenloher gate-optimized (open)",
+      "qubits": 1462,
+      "toffoli": 2060000.0,
+      "source": "https://arxiv.org/abs/2606.02235 via StarkWare table"
+    },
+    {
+      "name": "ECDSA.Fail baseline",
+      "qubits": 2715,
+      "toffoli": 3960753,
+      "source": "https://arxiv.org/pdf/2609.09582v2"
+    },
+    {
+      "name": "ECDSA.Fail record 17 Dec 2026",
+      "qubits": 1223,
+      "toffoli": 715176,
+      "source": "https://quantum.starkware.co/research/ecdsa-resource-estimates"
+    }
+  ],
+  "caveats": [
+    "toffoli_equivalent_ccz = toffoli + cswap + and_bloq, as Qualtran's total_t_and_ccz_count reports; and_bloq uncompute is measurement-based and free.",
+    "n=256 uses the symbolic formula; a concrete n=256 ECAdd is rejected for secp256k1's p because Qualtran requires 2p-1 < 2**n.",
+    "Counts are Qualtran's model, not an equivalence-checked circuit."
+  ]
+}

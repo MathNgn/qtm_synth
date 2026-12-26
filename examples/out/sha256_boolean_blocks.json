@@ -1,0 +1,543 @@
+{
+  "gl4_2_size": 20160,
+  "gl4_2_max_cnot_depth": 9,
+  "bfs_seconds": 0.29,
+  "blocks": {
+    "Ch": {
+      "on_set": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "zero_toffoli_possible": false,
+      "forms": {
+        "minterm": {
+          "logical": {
+            "mcx3": 4,
+            "toffoli": 0,
+            "cx": 0,
+            "x": 8
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.014433,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.000512793
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 4.87e-06
+              }
+            ],
+            "sha256_a": "47a5a76966a9cb34ff83830072b3b4239e1bf92707a87435d544b2464e898acb",
+            "sha256_b": "47a5a76966a9cb34ff83830072b3b4239e1bf92707a87435d544b2464e898acb",
+            "error": null
+          },
+          "lowered_two_qubit": 56,
+          "lowered_ops": {
+            "rz": 64,
+            "cx": 56,
+            "x": 9,
+            "sx": 2
+          }
+        },
+        "sop_dsop": {
+          "sop_cover": [
+            "0-1",
+            "11-"
+          ],
+          "sop_method": "topospine",
+          "sop_certified_optimal": true,
+          "dsop_cubes": [
+            "0-1",
+            "11-"
+          ],
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 2,
+            "cx": 0,
+            "x": 2
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.003261,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.000319485
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.000742903
+              }
+            ],
+            "sha256_a": "47a5a76966a9cb34ff83830072b3b4239e1bf92707a87435d544b2464e898acb",
+            "sha256_b": "cb1822aaabdc02e8c5afc445ab87ae2392111e6f919ad98e49fa129e579878f5",
+            "error": null
+          },
+          "lowered_two_qubit": 12,
+          "lowered_ops": {
+            "rz": 17,
+            "cx": 12,
+            "x": 2,
+            "sx": 2
+          }
+        },
+        "pprm": {
+          "cubes": [
+            "--1",
+            "1-1",
+            "11-"
+          ],
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 2,
+            "cx": 1,
+            "x": 0
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.001748,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.00032276999999999995
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.00020769
+              }
+            ],
+            "sha256_a": "47a5a76966a9cb34ff83830072b3b4239e1bf92707a87435d544b2464e898acb",
+            "sha256_b": "aa88cf9eb68bff81157513191d60c83828e029736c0d481877f42d6b4d7acb9e",
+            "error": null
+          },
+          "lowered_two_qubit": 12,
+          "lowered_ops": {
+            "rz": 18,
+            "cx": 12,
+            "sx": 5
+          }
+        },
+        "fprm": {
+          "cubes": [
+            "--1",
+            "1-1",
+            "11-"
+          ],
+          "polarity": 0,
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 2,
+            "cx": 1,
+            "x": 0
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.002026,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.000314538
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.000167376
+              }
+            ],
+            "sha256_a": "47a5a76966a9cb34ff83830072b3b4239e1bf92707a87435d544b2464e898acb",
+            "sha256_b": "aa88cf9eb68bff81157513191d60c83828e029736c0d481877f42d6b4d7acb9e",
+            "error": null
+          },
+          "lowered_two_qubit": 12,
+          "lowered_ops": {
+            "rz": 18,
+            "cx": 12,
+            "sx": 5
+          }
+        },
+        "search": {
+          "search_seconds": 1.0,
+          "toffoli_placement": [
+            0,
+            1,
+            3
+          ],
+          "min_cnot_with_one_toffoli": 3,
+          "x_gates": 0,
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 1,
+            "cx": 3,
+            "x": 0
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.002221,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.0002969049999999999
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.000141153
+              }
+            ],
+            "sha256_a": "47a5a76966a9cb34ff83830072b3b4239e1bf92707a87435d544b2464e898acb",
+            "sha256_b": "cf3a2157a39af8b00cdf9a403d94c3bf5ba72d075a823583204f4a880f29a809",
+            "error": null
+          },
+          "lowered_two_qubit": 9,
+          "lowered_ops": {
+            "rz": 10,
+            "cx": 9,
+            "sx": 2
+          }
+        }
+      }
+    },
+    "Maj": {
+      "on_set": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "zero_toffoli_possible": false,
+      "forms": {
+        "minterm": {
+          "logical": {
+            "mcx3": 4,
+            "toffoli": 0,
+            "cx": 0,
+            "x": 6
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.001549,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.00041436599999999994
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 5.52e-06
+              }
+            ],
+            "sha256_a": "fde914bc8935ae41ddb6872ebd70c1a77067e25ae57ab217edbc4ff250986b7d",
+            "sha256_b": "fde914bc8935ae41ddb6872ebd70c1a77067e25ae57ab217edbc4ff250986b7d",
+            "error": null
+          },
+          "lowered_two_qubit": 56,
+          "lowered_ops": {
+            "rz": 62,
+            "cx": 56,
+            "x": 6,
+            "sx": 2
+          }
+        },
+        "sop_dsop": {
+          "sop_cover": [
+            "-11",
+            "1-1",
+            "11-"
+          ],
+          "sop_method": "topospine",
+          "sop_certified_optimal": true,
+          "dsop_cubes": [
+            "-11",
+            "101",
+            "110"
+          ],
+          "logical": {
+            "mcx3": 2,
+            "toffoli": 1,
+            "cx": 0,
+            "x": 4
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.001715,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.00037361200000000005
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.000228309
+              }
+            ],
+            "sha256_a": "fde914bc8935ae41ddb6872ebd70c1a77067e25ae57ab217edbc4ff250986b7d",
+            "sha256_b": "6422e502b4a3c591a06f8a15ef0f46c0f1f3c55e5683bd93217d702b4a51646d",
+            "error": null
+          },
+          "lowered_two_qubit": 34,
+          "lowered_ops": {
+            "rz": 39,
+            "cx": 34,
+            "x": 4,
+            "sx": 2
+          }
+        },
+        "pprm": {
+          "cubes": [
+            "-11",
+            "1-1",
+            "11-"
+          ],
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 3,
+            "cx": 0,
+            "x": 0
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.004875,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.000332904
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.000216061
+              }
+            ],
+            "sha256_a": "fde914bc8935ae41ddb6872ebd70c1a77067e25ae57ab217edbc4ff250986b7d",
+            "sha256_b": "7589f75329add03b4c9bcd0e5bfa49369fe5fa818a59177d8b73c5cfdd1c38e4",
+            "error": null
+          },
+          "lowered_two_qubit": 18,
+          "lowered_ops": {
+            "rz": 22,
+            "cx": 18,
+            "sx": 2
+          }
+        },
+        "fprm": {
+          "cubes": [
+            "-11",
+            "1-1",
+            "11-"
+          ],
+          "polarity": 0,
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 3,
+            "cx": 0,
+            "x": 0
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.005426,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.00034008599999999997
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.00023132
+              }
+            ],
+            "sha256_a": "fde914bc8935ae41ddb6872ebd70c1a77067e25ae57ab217edbc4ff250986b7d",
+            "sha256_b": "7589f75329add03b4c9bcd0e5bfa49369fe5fa818a59177d8b73c5cfdd1c38e4",
+            "error": null
+          },
+          "lowered_two_qubit": 18,
+          "lowered_ops": {
+            "rz": 22,
+            "cx": 18,
+            "sx": 2
+          }
+        },
+        "search": {
+          "search_seconds": 1.02,
+          "toffoli_placement": [
+            0,
+            1,
+            3
+          ],
+          "min_cnot_with_one_toffoli": 5,
+          "x_gates": 0,
+          "logical": {
+            "mcx3": 0,
+            "toffoli": 1,
+            "cx": 5,
+            "x": 0
+          },
+          "truth_table_ok": true,
+          "qcec_vs_minterm": {
+            "ok": true,
+            "verdict": "equivalent",
+            "engine": "mqt.qcec",
+            "engine_version": "3.12.1",
+            "configuration": {
+              "parallel": false,
+              "run_alternating_checker": true,
+              "run_simulation_checker": true,
+              "run_construction_checker": false,
+              "run_zx_checker": false,
+              "timeout": 60.0
+            },
+            "seconds": 0.001626,
+            "checkers": [
+              {
+                "checker": "decision_diagram_simulation",
+                "equivalence": "equivalent",
+                "runtime": 0.000362359
+              },
+              {
+                "checker": "decision_diagram_alternating",
+                "equivalence": "equivalent",
+                "runtime": 0.000213861
+              }
+            ],
+            "sha256_a": "fde914bc8935ae41ddb6872ebd70c1a77067e25ae57ab217edbc4ff250986b7d",
+            "sha256_b": "ceb342b6941ebe08a17da62b26ffcec2a5ba4c85c514735c74537be4c28c0b2b",
+            "error": null
+          },
+          "lowered_two_qubit": 11,
+          "lowered_ops": {
+            "cx": 11,
+            "rz": 10,
+            "sx": 2
+          }
+        }
+      }
+    }
+  }
+}

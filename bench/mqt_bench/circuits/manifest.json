@@ -1,0 +1,753 @@
+{
+  "schema_version": "1.0",
+  "mqt_bench_version": "2.4.0",
+  "mqt_core_version": "4.3.0",
+  "qiskit_version": "2.6.3",
+  "python_version": "3.14.8",
+  "level": "alg",
+  "qasm_format": "openqasm2",
+  "parameter_seed": 42,
+  "circuits": [
+    {
+      "id": "ghz_3q",
+      "benchmark": "ghz",
+      "circuit_size": 3,
+      "level": "alg",
+      "params": {},
+      "file": "ghz_3q.qasm",
+      "sha256": "d18f465216bce7e46b26d3815472ea7e1bb8f9f2c323e060f25ae47c65a99193",
+      "num_qubits": 3,
+      "num_clbits": 3,
+      "depth": 4,
+      "ops": {
+        "barrier": 1,
+        "cx": 2,
+        "h": 1,
+        "measure": 3
+      }
+    },
+    {
+      "id": "ghz_8q",
+      "benchmark": "ghz",
+      "circuit_size": 8,
+      "level": "alg",
+      "params": {},
+      "file": "ghz_8q.qasm",
+      "sha256": "fec966b68ece2ef45dfd035013c1795f924f522e73c5d0341f2d0c1ae8bf3a95",
+      "num_qubits": 8,
+      "num_clbits": 8,
+      "depth": 9,
+      "ops": {
+        "barrier": 1,
+        "cx": 7,
+        "h": 1,
+        "measure": 8
+      }
+    },
+    {
+      "id": "dj_5q",
+      "benchmark": "dj",
+      "circuit_size": 5,
+      "level": "alg",
+      "params": {},
+      "file": "dj_5q.qasm",
+      "sha256": "1275c0199a5c51cca4212205efb97235e9cf5d85304903aee0decbf7a2d579e6",
+      "num_qubits": 5,
+      "num_clbits": 4,
+      "depth": 5,
+      "ops": {
+        "Oracle": 1,
+        "barrier": 1,
+        "h": 9,
+        "measure": 4,
+        "x": 1
+      }
+    },
+    {
+      "id": "qft_4q",
+      "benchmark": "qft",
+      "circuit_size": 4,
+      "level": "alg",
+      "params": {},
+      "file": "qft_4q.qasm",
+      "sha256": "99887b5b4461b68f84bd70841a925ebdb7b38cd8240b8480c3490dd41adef65b",
+      "num_qubits": 4,
+      "num_clbits": 4,
+      "depth": 2,
+      "ops": {
+        "barrier": 1,
+        "measure": 4,
+        "qft": 1
+      }
+    },
+    {
+      "id": "qft_6q",
+      "benchmark": "qft",
+      "circuit_size": 6,
+      "level": "alg",
+      "params": {},
+      "file": "qft_6q.qasm",
+      "sha256": "4e8f0d4d7ac039315c021a3898e11d6d42c1f732c6c51be88db1f20036f84d1a",
+      "num_qubits": 6,
+      "num_clbits": 6,
+      "depth": 2,
+      "ops": {
+        "barrier": 1,
+        "measure": 6,
+        "qft": 1
+      }
+    },
+    {
+      "id": "qpeexact_4q",
+      "benchmark": "qpeexact",
+      "circuit_size": 4,
+      "level": "alg",
+      "params": {},
+      "file": "qpeexact_4q.qasm",
+      "sha256": "9c54ea898a1548a54e41468815507e7281a32251dbfa9d8495f93048025d7290",
+      "num_qubits": 4,
+      "num_clbits": 3,
+      "depth": 9,
+      "ops": {
+        "barrier": 1,
+        "cp": 4,
+        "h": 6,
+        "measure": 3,
+        "swap": 1,
+        "x": 1
+      }
+    },
+    {
+      "id": "qpeinexact_5q",
+      "benchmark": "qpeinexact",
+      "circuit_size": 5,
+      "level": "alg",
+      "params": {},
+      "file": "qpeinexact_5q.qasm",
+      "sha256": "9d33fd51b2b289d8b4e72a5e004356834dda806d7e8189552f9bdde2777b6827",
+      "num_qubits": 5,
+      "num_clbits": 4,
+      "depth": 14,
+      "ops": {
+        "barrier": 1,
+        "cp": 10,
+        "h": 8,
+        "measure": 4,
+        "swap": 2,
+        "x": 1
+      }
+    },
+    {
+      "id": "grover_4q",
+      "benchmark": "grover",
+      "circuit_size": 4,
+      "level": "alg",
+      "params": {},
+      "file": "grover_4q.qasm",
+      "sha256": "14941ad3e85904700491d1557876671cbd037e6d619a31c55577b8ba87d20d4b",
+      "num_qubits": 4,
+      "num_clbits": 4,
+      "depth": 4,
+      "ops": {
+        "Q": 2,
+        "barrier": 1,
+        "h": 3,
+        "measure": 4,
+        "x": 1
+      }
+    },
+    {
+      "id": "qaoa_4q",
+      "benchmark": "qaoa",
+      "circuit_size": 4,
+      "level": "alg",
+      "params": {
+        "repetitions": 2,
+        "seed": 50,
+        "param_seed": 50
+      },
+      "file": "qaoa_4q.qasm",
+      "sha256": "4b4c0d24850eb879d5da0e431f1239238176cb7bf6b88f542943ddd8e2707219",
+      "num_qubits": 4,
+      "num_clbits": 4,
+      "depth": 13,
+      "ops": {
+        "barrier": 1,
+        "h": 4,
+        "measure": 4,
+        "rx": 8,
+        "rzz": 10
+      }
+    },
+    {
+      "id": "wstate_5q",
+      "benchmark": "wstate",
+      "circuit_size": 5,
+      "level": "alg",
+      "params": {},
+      "file": "wstate_5q.qasm",
+      "sha256": "77ee663f279fa8ef1a7c7306f19975fb37f84e7dc41673a61e28ac25a2ddddbd",
+      "num_qubits": 5,
+      "num_clbits": 5,
+      "depth": 11,
+      "ops": {
+        "barrier": 1,
+        "cx": 4,
+        "cz": 4,
+        "measure": 5,
+        "ry": 8,
+        "x": 1
+      }
+    },
+    {
+      "id": "graphstate_6q",
+      "benchmark": "graphstate",
+      "circuit_size": 6,
+      "level": "alg",
+      "params": {
+        "degree": 2,
+        "seed": 52
+      },
+      "file": "graphstate_6q.qasm",
+      "sha256": "5258a9035309d564c496ab4a3524ad95f2b5364053270f2b267073d43326bad6",
+      "num_qubits": 6,
+      "num_clbits": 6,
+      "depth": 5,
+      "ops": {
+        "barrier": 1,
+        "cz": 6,
+        "h": 6,
+        "measure": 6
+      }
+    },
+    {
+      "id": "vqe_su2_4q",
+      "benchmark": "vqe_su2",
+      "circuit_size": 4,
+      "level": "alg",
+      "params": {
+        "param_seed": 53
+      },
+      "file": "vqe_su2_4q.qasm",
+      "sha256": "38b61ab6bbfde7e1a0092c84436bc028878c3d7d05a8bc7b8a72287622a2de7b",
+      "num_qubits": 4,
+      "num_clbits": 4,
+      "depth": 16,
+      "ops": {
+        "barrier": 1,
+        "cx": 9,
+        "measure": 4,
+        "ry": 16,
+        "rz": 16
+      }
+    },
+    {
+      "id": "ghz_10q",
+      "benchmark": "ghz",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {},
+      "file": "ghz_10q.qasm",
+      "sha256": "952d6eef96125a71ace21d27977281c7596350255b5f2d45ba435b4d18a94526",
+      "num_qubits": 10,
+      "num_clbits": 10,
+      "depth": 11,
+      "ops": {
+        "barrier": 1,
+        "cx": 9,
+        "h": 1,
+        "measure": 10
+      }
+    },
+    {
+      "id": "ghz_12q",
+      "benchmark": "ghz",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {},
+      "file": "ghz_12q.qasm",
+      "sha256": "c2e70ed27c015eb326b67f1e440ac4add3a7fa89df57bdd0ad840027824c501b",
+      "num_qubits": 12,
+      "num_clbits": 12,
+      "depth": 13,
+      "ops": {
+        "barrier": 1,
+        "cx": 11,
+        "h": 1,
+        "measure": 12
+      }
+    },
+    {
+      "id": "ghz_14q",
+      "benchmark": "ghz",
+      "circuit_size": 14,
+      "level": "alg",
+      "params": {},
+      "file": "ghz_14q.qasm",
+      "sha256": "687ff40383a568c8abfe7ecba75af401d0f2c5399c53404a94ca6fb66a7b0b41",
+      "num_qubits": 14,
+      "num_clbits": 14,
+      "depth": 15,
+      "ops": {
+        "barrier": 1,
+        "cx": 13,
+        "h": 1,
+        "measure": 14
+      }
+    },
+    {
+      "id": "ghz_16q",
+      "benchmark": "ghz",
+      "circuit_size": 16,
+      "level": "alg",
+      "params": {},
+      "file": "ghz_16q.qasm",
+      "sha256": "a7ae4d94b67c79e94702e55574547d02901e06cda116448fd610370cbab2a02c",
+      "num_qubits": 16,
+      "num_clbits": 16,
+      "depth": 17,
+      "ops": {
+        "barrier": 1,
+        "cx": 15,
+        "h": 1,
+        "measure": 16
+      }
+    },
+    {
+      "id": "dj_10q",
+      "benchmark": "dj",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {},
+      "file": "dj_10q.qasm",
+      "sha256": "fac049fed0dc820e239d0cac196b2b2a3eeb0530a9153474e4c6c1c21fb92fdc",
+      "num_qubits": 10,
+      "num_clbits": 9,
+      "depth": 5,
+      "ops": {
+        "Oracle": 1,
+        "barrier": 1,
+        "h": 19,
+        "measure": 9,
+        "x": 1
+      }
+    },
+    {
+      "id": "dj_12q",
+      "benchmark": "dj",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {},
+      "file": "dj_12q.qasm",
+      "sha256": "d14669753b6b21862af8cfdb94bc00ca61d0644a8535fb77b7c10176db9d5174",
+      "num_qubits": 12,
+      "num_clbits": 11,
+      "depth": 5,
+      "ops": {
+        "Oracle": 1,
+        "barrier": 1,
+        "h": 23,
+        "measure": 11,
+        "x": 1
+      }
+    },
+    {
+      "id": "dj_14q",
+      "benchmark": "dj",
+      "circuit_size": 14,
+      "level": "alg",
+      "params": {},
+      "file": "dj_14q.qasm",
+      "sha256": "6b2eb46e93f203d023337ccb2d8c5cf0d1c6d16bb2262a25d673e6a2ccdbcfbc",
+      "num_qubits": 14,
+      "num_clbits": 13,
+      "depth": 5,
+      "ops": {
+        "Oracle": 1,
+        "barrier": 1,
+        "h": 27,
+        "measure": 13,
+        "x": 1
+      }
+    },
+    {
+      "id": "dj_16q",
+      "benchmark": "dj",
+      "circuit_size": 16,
+      "level": "alg",
+      "params": {},
+      "file": "dj_16q.qasm",
+      "sha256": "d20bee5432df0e528ee20a57b35830a4ffda20408022cad96b78ed1e2715dc7a",
+      "num_qubits": 16,
+      "num_clbits": 15,
+      "depth": 5,
+      "ops": {
+        "Oracle": 1,
+        "barrier": 1,
+        "h": 31,
+        "measure": 15,
+        "x": 1
+      }
+    },
+    {
+      "id": "graphstate_10q",
+      "benchmark": "graphstate",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {
+        "degree": 2,
+        "seed": 62
+      },
+      "file": "graphstate_10q.qasm",
+      "sha256": "08e531eec69dd5f0e3316fe8b15b9ef9accbe0d731833307c54cc3f9b9fda37c",
+      "num_qubits": 10,
+      "num_clbits": 10,
+      "depth": 7,
+      "ops": {
+        "barrier": 1,
+        "cz": 10,
+        "h": 10,
+        "measure": 10
+      }
+    },
+    {
+      "id": "graphstate_12q",
+      "benchmark": "graphstate",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {
+        "degree": 2,
+        "seed": 63
+      },
+      "file": "graphstate_12q.qasm",
+      "sha256": "9896e7dc78c8975587f4d8d01b2ce8696d6a0aa86bb9b115c9d4275106c0e87d",
+      "num_qubits": 12,
+      "num_clbits": 12,
+      "depth": 5,
+      "ops": {
+        "barrier": 1,
+        "cz": 12,
+        "h": 12,
+        "measure": 12
+      }
+    },
+    {
+      "id": "graphstate_14q",
+      "benchmark": "graphstate",
+      "circuit_size": 14,
+      "level": "alg",
+      "params": {
+        "degree": 2,
+        "seed": 64
+      },
+      "file": "graphstate_14q.qasm",
+      "sha256": "91d9958103cb0acdcf5546fd76cfca80662f07134eee2462f4ef5fb0982b2d28",
+      "num_qubits": 14,
+      "num_clbits": 14,
+      "depth": 6,
+      "ops": {
+        "barrier": 1,
+        "cz": 14,
+        "h": 14,
+        "measure": 14
+      }
+    },
+    {
+      "id": "graphstate_16q",
+      "benchmark": "graphstate",
+      "circuit_size": 16,
+      "level": "alg",
+      "params": {
+        "degree": 2,
+        "seed": 65
+      },
+      "file": "graphstate_16q.qasm",
+      "sha256": "24f41e08d4b837b4afe3d191e43c4e401b15fd8e156c71bab21cb988ed75bf1d",
+      "num_qubits": 16,
+      "num_clbits": 16,
+      "depth": 7,
+      "ops": {
+        "barrier": 1,
+        "cz": 16,
+        "h": 16,
+        "measure": 16
+      }
+    },
+    {
+      "id": "wstate_10q",
+      "benchmark": "wstate",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {},
+      "file": "wstate_10q.qasm",
+      "sha256": "76c568887148c9543d77b113b8a7d9d459dcfb4fad9c6b1cef0c1044083e62ae",
+      "num_qubits": 10,
+      "num_clbits": 10,
+      "depth": 21,
+      "ops": {
+        "barrier": 1,
+        "cx": 9,
+        "cz": 9,
+        "measure": 10,
+        "ry": 18,
+        "x": 1
+      }
+    },
+    {
+      "id": "wstate_12q",
+      "benchmark": "wstate",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {},
+      "file": "wstate_12q.qasm",
+      "sha256": "c1f68f3e4d141ca9b7447dca39c6d9d690adf8b6dcbb715bf0f94116f7ee894e",
+      "num_qubits": 12,
+      "num_clbits": 12,
+      "depth": 25,
+      "ops": {
+        "barrier": 1,
+        "cx": 11,
+        "cz": 11,
+        "measure": 12,
+        "ry": 22,
+        "x": 1
+      }
+    },
+    {
+      "id": "wstate_14q",
+      "benchmark": "wstate",
+      "circuit_size": 14,
+      "level": "alg",
+      "params": {},
+      "file": "wstate_14q.qasm",
+      "sha256": "c3f4429a444f7d18987bae88a5b7dd3439be9f97d58c9c5c61819a1d71215991",
+      "num_qubits": 14,
+      "num_clbits": 14,
+      "depth": 29,
+      "ops": {
+        "barrier": 1,
+        "cx": 13,
+        "cz": 13,
+        "measure": 14,
+        "ry": 26,
+        "x": 1
+      }
+    },
+    {
+      "id": "wstate_16q",
+      "benchmark": "wstate",
+      "circuit_size": 16,
+      "level": "alg",
+      "params": {},
+      "file": "wstate_16q.qasm",
+      "sha256": "5256ff3dd91ff999ff2f63c32ecfe059a393d3ef5e5fe1799597237cfd453a5c",
+      "num_qubits": 16,
+      "num_clbits": 16,
+      "depth": 33,
+      "ops": {
+        "barrier": 1,
+        "cx": 15,
+        "cz": 15,
+        "measure": 16,
+        "ry": 30,
+        "x": 1
+      }
+    },
+    {
+      "id": "cdkm_adder_10q",
+      "benchmark": "cdkm_ripple_carry_adder",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {},
+      "file": "cdkm_adder_10q.qasm",
+      "sha256": "d6a3f2ffc9743518d01bfeec9011511139459f3d250957437da470ee6998abfa",
+      "num_qubits": 10,
+      "num_clbits": 5,
+      "depth": 10,
+      "ops": {
+        "MAJ": 4,
+        "UMA": 4,
+        "barrier": 1,
+        "cx": 1,
+        "measure": 5
+      }
+    },
+    {
+      "id": "cdkm_adder_12q",
+      "benchmark": "cdkm_ripple_carry_adder",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {},
+      "file": "cdkm_adder_12q.qasm",
+      "sha256": "076b6bf5ad0874310d01f8b4b0e3afdecf1421aea5908e02d79e2f814fbaf274",
+      "num_qubits": 12,
+      "num_clbits": 6,
+      "depth": 12,
+      "ops": {
+        "MAJ": 5,
+        "UMA": 5,
+        "barrier": 1,
+        "cx": 1,
+        "measure": 6
+      }
+    },
+    {
+      "id": "cdkm_adder_14q",
+      "benchmark": "cdkm_ripple_carry_adder",
+      "circuit_size": 14,
+      "level": "alg",
+      "params": {},
+      "file": "cdkm_adder_14q.qasm",
+      "sha256": "06daa400085bd7a95b2c60b7792dfb354dfb2f980d654924e707b7a5e44281fa",
+      "num_qubits": 14,
+      "num_clbits": 7,
+      "depth": 14,
+      "ops": {
+        "MAJ": 6,
+        "UMA": 6,
+        "barrier": 1,
+        "cx": 1,
+        "measure": 7
+      }
+    },
+    {
+      "id": "cdkm_adder_16q",
+      "benchmark": "cdkm_ripple_carry_adder",
+      "circuit_size": 16,
+      "level": "alg",
+      "params": {},
+      "file": "cdkm_adder_16q.qasm",
+      "sha256": "40bd7218a5bac1d695c36d20f312701bf0fce3342f6dae5ab0b9ad0ccef2cb53",
+      "num_qubits": 16,
+      "num_clbits": 8,
+      "depth": 16,
+      "ops": {
+        "MAJ": 7,
+        "UMA": 7,
+        "barrier": 1,
+        "cx": 1,
+        "measure": 8
+      }
+    },
+    {
+      "id": "qft_10q",
+      "benchmark": "qft",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {},
+      "file": "qft_10q.qasm",
+      "sha256": "3757225cfddb9423345da3cb145de7d1094267123d7dfdc1544fd2e32648c2b2",
+      "num_qubits": 10,
+      "num_clbits": 10,
+      "depth": 2,
+      "ops": {
+        "barrier": 1,
+        "measure": 10,
+        "qft": 1
+      }
+    },
+    {
+      "id": "qft_12q",
+      "benchmark": "qft",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {},
+      "file": "qft_12q.qasm",
+      "sha256": "238eed12a593fbe8b6b372a46ab2aacde963129f5d2c824625c80f13de4d2883",
+      "num_qubits": 12,
+      "num_clbits": 12,
+      "depth": 2,
+      "ops": {
+        "barrier": 1,
+        "measure": 12,
+        "qft": 1
+      }
+    },
+    {
+      "id": "qpeexact_10q",
+      "benchmark": "qpeexact",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {},
+      "file": "qpeexact_10q.qasm",
+      "sha256": "cf959ee68c04161b44552f42787b0560009523518045db45409d0913f52e8b07",
+      "num_qubits": 10,
+      "num_clbits": 9,
+      "depth": 25,
+      "ops": {
+        "barrier": 1,
+        "cp": 43,
+        "h": 18,
+        "measure": 9,
+        "swap": 4,
+        "x": 1
+      }
+    },
+    {
+      "id": "qpeexact_12q",
+      "benchmark": "qpeexact",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {},
+      "file": "qpeexact_12q.qasm",
+      "sha256": "23e8e06de12965109a18aa3540d85ecfc5097f0a401f43fa7fc24df7b7efad1b",
+      "num_qubits": 12,
+      "num_clbits": 11,
+      "depth": 33,
+      "ops": {
+        "barrier": 1,
+        "cp": 65,
+        "h": 22,
+        "measure": 11,
+        "swap": 5,
+        "x": 1
+      }
+    },
+    {
+      "id": "qaoa_10q",
+      "benchmark": "qaoa",
+      "circuit_size": 10,
+      "level": "alg",
+      "params": {
+        "repetitions": 2,
+        "seed": 78,
+        "param_seed": 78
+      },
+      "file": "qaoa_10q.qasm",
+      "sha256": "c275c87f477f99192bf6fe613cf7741b62d11c0ce7ab9079441473013ff963d9",
+      "num_qubits": 10,
+      "num_clbits": 10,
+      "depth": 27,
+      "ops": {
+        "barrier": 1,
+        "h": 10,
+        "measure": 10,
+        "rx": 20,
+        "rzz": 44
+      }
+    },
+    {
+      "id": "qaoa_12q",
+      "benchmark": "qaoa",
+      "circuit_size": 12,
+      "level": "alg",
+      "params": {
+        "repetitions": 2,
+        "seed": 79,
+        "param_seed": 79
+      },
+      "file": "qaoa_12q.qasm",
+      "sha256": "182a84ce2457a165697bd778140d9e6641f511951f8d148d1302973e6f6de911",
+      "num_qubits": 12,
+      "num_clbits": 12,
+      "depth": 32,
+      "ops": {
+        "barrier": 1,
+        "h": 12,
+        "measure": 12,
+        "rx": 24,
+        "rzz": 80
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qtm_synth"
+version = "0.1.0.dev0"
+description = "English to verified quantum circuits: typed intent, staged lowering, a certificate after every pass."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Alan J. Coppola" }]
+keywords = ["quantum", "synthesis", "verification", "equivalence-checking", "compiler"]
+dependencies = [
+  "qiskit>=2.0",
+  "qiskit-aer>=0.17",
+  "mqt.qcec>=3.0",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+draw = ["matplotlib>=3.8", "pylatexenc>=2.10"]
+mcp = ["mcp>=1.2"]
+zx = ["pyzx>=0.9"]
+dev = ["pytest>=8.0"]
+all = ["matplotlib>=3.8", "pylatexenc>=2.10", "mcp>=1.2", "pyzx>=0.9", "pytest>=8.0"]
+
+[project.scripts]
+qtm-synth = "qtm_synth.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MathNgn/qtm_synth"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qtm_synth = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: takes more than about ten seconds"]

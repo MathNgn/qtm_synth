@@ -1,0 +1,7 @@
+{
+  "a 5 qubit ghz state": {"design":"ghz","params":{"n":5}},
+  "prepare a cat state on a grid": {"design":"ghz","target":"grid"},
+  "ghz": {"design":"ghz"},
+  "estimate the phase 0.3125 to 4 bits": {"design":"qpe","params":{"phase":0.3125,"precision":4}},
+  "grover search on 3 qubits for 101": {"design":"grover","params":{"n":3,"marked":["101"]}}
+}

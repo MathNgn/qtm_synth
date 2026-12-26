@@ -1,0 +1,1012 @@
+{
+  "tool_versions": {
+    "qtm_synth": "0.1.0.dev0",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "mqt.qcec": "3.12.1",
+    "mqt.core": "3.12.0",
+    "numpy": "2.5.5",
+    "topospine": "0.2.0 (source checkout)",
+    "pyzx": "0.10.9",
+    "mcp": "2.4.1",
+    "python": "3.14.8"
+  },
+  "repeats": 3,
+  "timeout_s": 60.0,
+  "runs": 116,
+  "certified": 116,
+  "rows": [
+    {
+      "design": "ghz",
+      "params": {
+        "n": 5
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5325202550011454,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 5,
+      "two_qubit": 4,
+      "depth": 7,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 5
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5275587999931304,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 5,
+      "two_qubit": 4,
+      "depth": 7,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 5
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5257226520043332,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 5,
+      "two_qubit": 7,
+      "depth": 10,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 5
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5202580390032381,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 5,
+      "two_qubit": 4,
+      "depth": 7,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 12
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.543575679010246,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 12,
+      "two_qubit": 11,
+      "depth": 14,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 12
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5398241570073878,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 12,
+      "two_qubit": 11,
+      "depth": 14,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 12
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5560249749978539,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 12,
+      "two_qubit": 16,
+      "depth": 33,
+      "failures": []
+    },
+    {
+      "design": "ghz",
+      "params": {
+        "n": 12
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5360200299910503,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 12,
+      "two_qubit": 11,
+      "depth": 14,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 5
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6209105839952826,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 6,
+      "logical_gates": 25,
+      "two_qubit": 43,
+      "depth": 65,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 5
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6338092859950848,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 6,
+      "logical_gates": 25,
+      "two_qubit": 41,
+      "depth": 64,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 5
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6032412759959698,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 6,
+      "logical_gates": 25,
+      "two_qubit": 47,
+      "depth": 69,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 5
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5867709910089616,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 6,
+      "logical_gates": 25,
+      "two_qubit": 27,
+      "depth": 36,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 8,
+        "phase": 0.3333333333333333
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.2411492249957519,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 9,
+      "logical_gates": 53,
+      "two_qubit": 126,
+      "depth": 119,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 8,
+        "phase": 0.3333333333333333
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.9777890170080354,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 9,
+      "logical_gates": 53,
+      "two_qubit": 112,
+      "depth": 107,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 8,
+        "phase": 0.3333333333333333
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.0761988079902949,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 9,
+      "logical_gates": 53,
+      "two_qubit": 123,
+      "depth": 135,
+      "failures": []
+    },
+    {
+      "design": "qpe",
+      "params": {
+        "precision": 8,
+        "phase": 0.3333333333333333
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.878322713993839,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 9,
+      "logical_gates": 53,
+      "two_qubit": 72,
+      "depth": 63,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "ring",
+        "n": 4,
+        "p": 1
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5578901720000431,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 4,
+      "logical_gates": 12,
+      "two_qubit": 12,
+      "depth": 27,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "ring",
+        "n": 4,
+        "p": 1
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.565377268998418,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 4,
+      "logical_gates": 12,
+      "two_qubit": 8,
+      "depth": 20,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "ring",
+        "n": 4,
+        "p": 1
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5722576310072327,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 4,
+      "logical_gates": 12,
+      "two_qubit": 11,
+      "depth": 28,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "ring",
+        "n": 4,
+        "p": 1
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.5445701640128391,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 4,
+      "logical_gates": 12,
+      "two_qubit": 8,
+      "depth": 20,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "complete",
+        "n": 5,
+        "p": 2
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6873616929951822,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 35,
+      "two_qubit": 69,
+      "depth": 103,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "complete",
+        "n": 5,
+        "p": 2
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6816254320001462,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 35,
+      "two_qubit": 58,
+      "depth": 91,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "complete",
+        "n": 5,
+        "p": 2
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6766565110010561,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 35,
+      "two_qubit": 62,
+      "depth": 100,
+      "failures": []
+    },
+    {
+      "design": "qaoa",
+      "params": {
+        "graph": "complete",
+        "n": 5,
+        "p": 2
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6244604980020085,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 35,
+      "two_qubit": 40,
+      "depth": 49,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 3
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.7015332159935497,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 3,
+      "logical_gates": 39,
+      "two_qubit": 39,
+      "depth": 100,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 3
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6788570240023546,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 3,
+      "logical_gates": 39,
+      "two_qubit": 39,
+      "depth": 100,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 3
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6626156619895482,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 3,
+      "logical_gates": 39,
+      "two_qubit": 39,
+      "depth": 100,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 3
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 0.6523698340024566,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 3,
+      "logical_gates": 39,
+      "two_qubit": 24,
+      "depth": 55,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 5,
+        "marked": [
+          "10110",
+          "00011"
+        ]
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.365116005006712,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 185,
+      "two_qubit": 343,
+      "depth": 558,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 5,
+        "marked": [
+          "10110",
+          "00011"
+        ]
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.2469167670060415,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 185,
+      "two_qubit": 272,
+      "depth": 453,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 5,
+        "marked": [
+          "10110",
+          "00011"
+        ]
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.2835692509979708,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 185,
+      "two_qubit": 255,
+      "depth": 508,
+      "failures": []
+    },
+    {
+      "design": "grover",
+      "params": {
+        "n": 5,
+        "marked": [
+          "10110",
+          "00011"
+        ]
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.1423935150087345,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 5,
+      "logical_gates": 185,
+      "two_qubit": 174,
+      "depth": 326,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 2.4319655260042055,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 71,
+      "two_qubit": 511,
+      "depth": 788,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 2.7858205859956797,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 71,
+      "two_qubit": 412,
+      "depth": 644,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 2.293804156011902,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 71,
+      "two_qubit": 438,
+      "depth": 694,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED",
+        "CERTIFIED",
+        "CERTIFIED"
+      ],
+      "certified": 3,
+      "repeats": 3,
+      "seconds_median": 1.483655481992173,
+      "mode": "whole",
+      "checks": 4,
+      "qubits": 12,
+      "logical_gates": 71,
+      "two_qubit": 254,
+      "depth": 429,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15,
+        "arith": "qft_adder"
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 20.893427353992593,
+      "mode": "blocks",
+      "checks": 112,
+      "qubits": 14,
+      "logical_gates": 1527,
+      "two_qubit": 6857,
+      "depth": 7953,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15,
+        "arith": "qft_adder"
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 17.385922640009085,
+      "mode": "blocks",
+      "checks": 112,
+      "qubits": 14,
+      "logical_gates": 1527,
+      "two_qubit": 4905,
+      "depth": 6725,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15,
+        "arith": "qft_adder"
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 20.230787826993037,
+      "mode": "blocks",
+      "checks": 112,
+      "qubits": 14,
+      "logical_gates": 1527,
+      "two_qubit": 5969,
+      "depth": 7589,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 15,
+        "arith": "qft_adder"
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 10.571522247002576,
+      "mode": "blocks",
+      "checks": 112,
+      "qubits": 14,
+      "logical_gates": 1527,
+      "two_qubit": 2872,
+      "depth": 3788,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 21
+      },
+      "target": "line",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 40.07598171499558,
+      "mode": "blocks",
+      "checks": 48,
+      "qubits": 15,
+      "logical_gates": 540,
+      "two_qubit": 20965,
+      "depth": 33542,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 21
+      },
+      "target": "grid",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 30.90012209500128,
+      "mode": "blocks",
+      "checks": 48,
+      "qubits": 15,
+      "logical_gates": 540,
+      "two_qubit": 13433,
+      "depth": 24776,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 21
+      },
+      "target": "heavy_hex",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 35.7100215620012,
+      "mode": "blocks",
+      "checks": 48,
+      "qubits": 15,
+      "logical_gates": 540,
+      "two_qubit": 17521,
+      "depth": 29141,
+      "failures": []
+    },
+    {
+      "design": "shor",
+      "params": {
+        "N": 21
+      },
+      "target": "full",
+      "verdicts": [
+        "CERTIFIED"
+      ],
+      "certified": 1,
+      "repeats": 1,
+      "seconds_median": 19.85696741299762,
+      "mode": "blocks",
+      "checks": 48,
+      "qubits": 15,
+      "logical_gates": 540,
+      "two_qubit": 7828,
+      "depth": 18784,
+      "failures": []
+    }
+  ]
+}
