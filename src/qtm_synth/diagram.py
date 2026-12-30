@@ -97,6 +97,9 @@ def pipeline_mermaid(summary: dict[str, Any]) -> str:
     e2e = summary.get("end_to_end", {}).get("check", {})
     lines.append(f'  {prev} --> C["Certificate: {summary.get("verdict", "?")}"]')
     lines.append(f'  L -. "end to end: {e2e.get("verdict", "not run")}" .-> C')
+    quality = summary.get("quality_check", {})
+    if quality.get("ran"):
+        lines.append(f'  L -.-> Q["Expected cut beats random: {_mark(quality["ok"])}"]')
     sim = summary.get("simulation") or {}
     if sim.get("ran"):
         lines.append(f'  {prev} --> M["Simulation: {sim.get("shots", "?")} shots, answer {_mark(sim.get("interpretation", {}).get("ok"))}"]')

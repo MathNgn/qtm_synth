@@ -79,8 +79,13 @@ def _print_summary(s: dict[str, Any], out: Path | None) -> None:
             print(f"answer      {'ok' if sim['interpretation'].get('ok') else 'NOT ok'}: {sim['interpretation'].get('detail', '')}")
     elif sim.get("note"):
         print(f"simulation  {sim['note']}")
-    print(f"verdict     {s['verdict']}   ({s['checks_run']} equivalence checks, {s['seconds_total']} s)")
-    if s["verdict"] == "CERTIFIED" and not s.get("answer_ok", True):
+    quality = s["quality_check"]
+    label = "not evaluated" if not quality["ran"] else ("pass" if quality["ok"] else "fail")
+    print(f"quality     {label}: {quality['detail']}")
+    if not s["answer_check"]["ran"]:
+        print("answer      not evaluated")
+    print(f"circuit     {s['verdict']}   ({s['checks_run']} equivalence checks, {s['seconds_total']} s)")
+    if s["verdict"] == "CERTIFIED" and s["answer_ok"] is False:
         print("            the lowering is certified, but the simulated answer is NOT the one asked for; "
               "this run counts as failed")
     for f in s["failures"]:

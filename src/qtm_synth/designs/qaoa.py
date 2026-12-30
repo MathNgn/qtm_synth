@@ -373,16 +373,14 @@ def reference_check(params: dict[str, Any], circuit: QuantumCircuit) -> dict[str
                 f"|<C> diff| = {exp_err:.3e}, max |p diff| = {prob_err:.3e} (tol 1e-9)"
             ),
         },
-        {
-            "name": "approximation ratio <C>/C_max beats random guess",
-            "ok": ratio_ok,
-            "detail": (
-                f"ratio = {approx_ratio:.6f} (<C>={got_exp:.6f}, C_max={int(c_max)}), "
-                f"random = {random_ratio:.6f} ({random_cut:.1f}/{int(c_max)})"
-            ),
-        },
     ]
-    return {"ok": state_ok and exp_ok and ratio_ok, "checks": checks}
+    quality = {
+        "ran": True, "ok": ratio_ok, "expected_cut": got_exp, "random_cut": random_cut,
+        "max_cut": int(c_max), "ratio": approx_ratio, "random_ratio": random_ratio,
+        "detail": (f"expected cut {got_exp:.6f} vs random {random_cut:.6f} "
+                   f"(maximum {int(c_max)}; ratio must beat random by > 1e-9)"),
+    }
+    return {"ok": state_ok and exp_ok, "checks": checks, "quality_check": quality}
 
 
 def interpret(params: dict[str, Any], counts: dict[str, int]) -> dict[str, Any]:

@@ -102,6 +102,8 @@ def explain(intent: Intent) -> str:
     i = checked_intent(intent.to_dict())
     params = ", ".join(f"{k}={v}" for k, v in i.params.items()
                        if not (k == "phase" and i.params.get("unitary") != "phase"))
+    if i.design == "qpe" and i.params.get("unitary") == "phase":
+        params += " (phase in turns, one turn = 2π radians)"
     return (f"{supported_designs()[i.design].SUMMARY} Settings: {params}. "
             f"Compile for {i.target} at optimization level {i.opt_level}; "
             f"use {i.shots} shots and seed {i.seed}.")
@@ -175,11 +177,28 @@ def _model(text: str, complete: Callable[[str], str], retries: int) -> ParseResu
                                   "and its parameters?"], backend="llm")
 
 
+def _check_request(text: str) -> None:
+    """Do not let any backend discard these unsupported physical constraints."""
+    if re.search(r"\b(?:amplitude|phase)[ -]damping\b|\b(?:noisy|depolari[sz]ing)\b", text):
+        raise IntentError("Only noiseless simulation is available. Would you like that instead?")
+    if re.search(r"\b(?:phase|eigenphase|qpe)\b", text) and re.search(
+            r"(?<![a-z])(?:rad(?:ians?)?s?|deg(?:rees?)?)\b|°|π|\bpi\b", text):
+        raise IntentError("What is the phase in turns (radians divided by 2π or degrees divided by 360)?")
+    ghz = re.search(r"\b(?:ghz|cat|greenberger-horne-zeilinger)\b", text)
+    if ghz and re.search(r"\b(?:minus|negative)\b|[−⁻]|ghz\s*-(?![a-z0-9])|-\s*\|1", text):
+        raise IntentError("Only the positive GHZ superposition is supported. Is that what you want?")
+    if ((ghz or re.search(r"\b(?:qpe|phase estimation)\b", text)) and
+            re.search(r"\b(?:ring|cycle|circular)\b", text)) or re.search(
+            r"\b(?:ring|cycle)[ -](?:device|hardware|target|topology|connectivity)\b", text):
+        raise IntentError("Ring hardware is unsupported. Which target: line, grid, heavy_hex or full?")
+
+
 def parse(text: str, *, backend: str = "rules", **kw: Any) -> ParseResult:
     """Produce a validated intent or questions. Confidence denotes acceptance only."""
     try:
         if not isinstance(text, str) or not text.strip():
             raise IntentError("Which circuit should I prepare?")
+        _check_request(_normalized(text))
         if backend == "rules":
             return _finish(_rules(_normalized(text)), text, backend)
         if backend == "recorded":
