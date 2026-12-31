@@ -45,6 +45,7 @@ def make_certificate(*, intent: dict[str, Any], reference: dict[str, Any], lower
     does_not = [
         "That the checker itself is free of bugs.",
         "That the intent is what the person meant.",
+        "That the design beats a performance baseline. See quality_check separately.",
         "Anything about behaviour on real hardware; the simulation is noiseless.",
         "Equality of global phase: verdicts are up to one overall phase factor.",
         "Exact equality: the checker accepts differences below its numerical thresholds "
@@ -84,6 +85,8 @@ def make_certificate(*, intent: dict[str, Any], reference: dict[str, Any], lower
         "reference_check": reference,
         "lowering": lowering,
         "simulation": simulation,
+        "quality_check": reference.get("quality_check", {
+            "ran": False, "ok": None, "detail": "no performance comparison for this run"}),
         "answer_check": answer_check,
         "files": files or {},
         "what_this_establishes": establishes,

@@ -102,4 +102,13 @@ The server uses offline rules for text and writes synthesis output to a
 new temporary directory. Copy files you need to keep. Use only with
 trusted local clients; resource use is not sandboxed. Existing OpenQASM 2
 inputs use Qiskit's parser with no local include path. OpenQASM 3 input
-also needs the optional `qiskit-qasm3-import` package.
+and disk replay use `qiskit-qasm3-import`, installed with the base package.
+
+## Physical assumptions
+
+Numeric phase values are in turns. For radians, divide by 2π before entering
+the phase. Explicit radians or degrees prompt a question, as do requests for
+negative GHZ, ring hardware or amplitude damping. A MaxCut ring graph is
+still allowed: the problem graph and the device connectivity are different.
+These checks run before rules, recordings or a model. They are not a general
+language verifier. Always review the echoed intent.

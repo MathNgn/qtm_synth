@@ -13,6 +13,7 @@ authors = [{ name = "Alan J. Coppola" }]
 keywords = ["quantum", "synthesis", "verification", "equivalence-checking", "compiler"]
 dependencies = [
   "qiskit>=2.0",
+  "qiskit-qasm3-import>=0.6.0",
   "qiskit-aer>=0.17",
   "mqt.qcec>=3.0",
   "numpy>=1.26",

@@ -1,0 +1,21 @@
+name: Fresh install and circuit replay
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install .
+      - run: qtm-synth design "Prepare a 3-qubit GHZ state" --no-diagrams -o runs/replay
+      - run: qtm-synth check runs/replay
+      - run: python -m pip install pytest
+      - run: python -m pytest -q tests/test_pass2_integrity.py

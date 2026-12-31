@@ -132,15 +132,17 @@ def run_intent(intent: Intent, outdir: str | Path | None = None, *, diagrams: bo
     reference = {**reference, "resolved_params": params}
     cert = cert_mod.make_certificate(intent=intent.to_dict(), reference=reference, lowering=lowering,
                                      simulation=simulation, versions=tool_versions(), files=files)
-    answer_ok = simulation.get("interpretation", {}).get("ok", True) if simulation.get("ran") else True
+    answer_ok = cert["answer_check"]["ok"]
     certified = cert["verdict"] == cert_mod.CERTIFIED
     summary: dict[str, Any] = {
         "verdict": cert["verdict"],
         # ok means both: the lowering is certified AND the simulated answer is the right one.
         # A correctly lowered circuit can still give a useless answer (Shor with an unlucky base).
-        "ok": certified and bool(answer_ok),
+        "ok": certified and answer_ok is True,
         "certified": certified,
-        "answer_ok": bool(answer_ok),
+        "answer_ok": answer_ok,
+        "answer_check": cert["answer_check"],
+        "quality_check": cert["quality_check"],
         "failures": cert["failures"],
         "intent": intent.to_dict(),
         "resolved_params": params,
@@ -192,7 +194,11 @@ def report_markdown(summary: dict[str, Any], mermaid: str, logical_text: str) ->
     lines = [f"# qtm_synth run: {it['design']}", ""]
     if it.get("source_text"):
         lines += [f"Request: \"{it['source_text']}\"", ""]
-    lines += [f"Verdict: **{summary['verdict']}**", ""]
+    lines += [f"Circuit verdict: **{summary['verdict']}**", ""]
+    for label, key in (("Expected performance", "quality_check"), ("Sampled answer", "answer_check")):
+        check = summary[key]
+        status = "not evaluated" if not check["ran"] else ("pass" if check["ok"] else "fail")
+        lines += [f"{label}: **{status}**. {check['detail']}", ""]
     if summary["failures"]:
         lines += ["Failures:", ""] + [f"- {f}" for f in summary["failures"]] + [""]
     lines += ["## Intent", "", "```json", json.dumps(it, indent=2, sort_keys=True), "```", ""]
@@ -274,9 +280,12 @@ def recheck(outdir: str | Path, *, timeout_s: float = 120.0) -> dict[str, Any]:
 
     def done() -> dict[str, Any]:
         answer = cert.get("answer_check", {})
+        circuit_ok = not problems and cert.get("verdict") == cert_mod.CERTIFIED
         if answer.get("ran") and not answer.get("ok") and "the recorded answer check failed" not in problems:
             problems.append("the recorded answer check failed")
-        return {"ok": not problems and cert.get("verdict") == cert_mod.CERTIFIED,
+        return {"ok": circuit_ok and answer.get("ok") is True,
+                "certified": circuit_ok, "recorded_answer_check": answer,
+                "recorded_quality_check": cert.get("quality_check"),
                 "recorded_verdict": cert.get("verdict"), "problems": problems, "checks": checks}
 
     def same(a: QuantumCircuit, b: QuantumCircuit, what: str, *, allow_checker: bool = True) -> bool:

@@ -2,13 +2,13 @@
 
 Quantum computer design tools. The goal: describe a quantum circuit or a quantum device in English and get back a design that has been synthesized, checked, simulated where that is possible, costed where it is not, and lowered toward a specific machine. Version 0.1 does the circuit half of that, on generic coupling graphs, for five designs.
 
-Part of [MathNgn](https://github.com/MathNgn). Project home: mathngn.org/qtm_synth (planned). License: Apache-2.0.
+Part of [MathNgn](https://mathngn.org). [Try the recorded circuit tutorial](https://mathngn.pplx.app/quantum/index.html). License: Apache-2.0.
 
 ## Status
 
 Version 0.1 development build, 26 December 2026. Install from source; there is no PyPI release. Nothing here has run on hardware.
 
-What works today, measured on one machine (details and commands in [`bench/results/`](bench/results/)):
+Historical benchmark results from the December 26 development build, measured on one machine, not a rerun of the current source (details and commands in [`bench/results/`](bench/results/)):
 
 - Five designs go from an English sentence to a device-level circuit with an equivalence check after every lowering stage: GHZ, phase estimation, QAOA for MaxCut, Grover search with a minimized oracle, and Shor order finding for small N.
 - 116 of 116 design-by-target runs certified on four coupling graphs (line, grid, heavy-hex, all-to-all) with the right answer in simulation.
@@ -76,6 +76,17 @@ English  ->  typed intent (JSON)  ->  logical circuit  ->  synthesis  ->  mappin
 - `qtm-synth check` does not trust the certificate. It builds the logical circuit again from the intent, repeats the reference check, repeats the equivalence check on every kept stage (or every block), and compares `lowered.qasm`, the file you would run, with the rebuilt circuit and the expected readout wires. It reads the recorded answer check; it does not repeat the simulation.
 
 Other entry points: `qtm-synth mcp` starts a Model Context Protocol server so that an agent can call the same pipeline, and [`skills/qtm-synth/SKILL.md`](skills/qtm-synth/SKILL.md) tells an agent how to use it. [`tutorials/`](tutorials/) has an executed notebook that walks through all of this.
+
+## Reading the three results
+
+- **Circuit:** `certified` covers the reference on the specified input and the checked lowering, not a translation of the English.
+- **Expected performance:** `quality_check` compares the MaxCut expected cut with random assignment. Equal performance is not an improvement, but is not a circuit error. Other designs without a comparison report “not evaluated.”
+- **Sample:** `answer_ok` reports the design's test on the measured counts. For MaxCut it asks whether an optimal cut appeared. For GHZ it checks allowed strings, not coherence. A skipped sample has value `null`, not success.
+
+Overall `ok` requires certification and a passing sample, not a performance gain.
+Replay reports `certified` separately from overall `ok` and labels recorded results;
+it does not run a new sample. The OpenQASM 3 importer is a base dependency.
+For phase units and unsupported requests see the [English guide](docs/ENGLISH_FRONT_END.md#physical-assumptions).
 
 ## What a certificate does not tell you
 

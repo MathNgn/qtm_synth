@@ -125,12 +125,13 @@ def synthesize(text: str | None = None, intent: dict | None = None,
     result = run_intent(validated, outdir=folder)
     summary = result.summary
     certified = bool(summary.get("certified", summary.get("verdict") == "CERTIFIED"))
-    answer_ok = bool(summary.get("answer_ok", True))
+    answer_ok = summary.get("answer_ok")
     ok = bool(result.ok and certified and answer_ok)
     return {
         "ok": ok,
         "certified": certified,
         "answer_ok": answer_ok,
+        "quality_check": summary.get("quality_check"),
         "summary": summary,
         "outdir": str(result.outdir or folder),
     }
